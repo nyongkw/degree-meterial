@@ -1,0 +1,165 @@
+# Chapter 1: Introduction to Human-Computer Interaction (HCI)
+
+> **Exam Scope Alignment / 考试范围对应**
+> - **Section C (Essay 重点):** Design Process (Waterfall vs. HCI Framework), PACT Analysis
+> - **Section A (Objective 选择题):** All core definitions, Usability & UX, Contributing Disciplines
+
+---
+
+## 🔥 Part 1: Design Process (Section C Essay 重点)
+
+### 1. Traditional Approach: Waterfall Lifecycle Model (传统方式：瀑布模型)
+- The traditional software development process follows a number of stages in sequence.
+  传统的软件开发流程是按顺序执行多个阶段的。
+- At the beginning, system requirements are analyzed, then converted into a design, coded, tested, and finally the product becomes operational.
+  一开始先分析系统需求，接着转化为设计、编写代码、进行测试，最后产品正式投入运行。
+- This sequential approach is called the **"Waterfall" lifecycle model** of software development.
+  这种按部就班的开发方法被称为软件开发的**“瀑布”生命周期模型**。
+- The Waterfall approach is often driven by functional processing requirements.
+  瀑布模型通常是由功能性处理需求驱动的。
+- It tends to deliver what the designer *thinks* the users want, rather than what users actually need.
+  它往往交付的是设计师*自认为*用户想要的东西，而不是用户真正需要的。
+
+### 2. HCI Framework (HCI 开发框架 / 以用户为中心的设计)
+- To make a good UI, we must focus on users and their tasks (be user-centered).
+  要做出好的用户界面，我们必须以用户和他们的任务为核心（以用户为中心）。
+- Analyze the user's tasks so the system can provide functionality to support those tasks.
+  分析用户的任务，以便系统能提供相应的功能来支持这些任务。
+- Build a little by creating a prototype.
+  先做一点：构建原型（Prototype）。
+- Test a little by carrying out early usability testing and evaluation with real users.
+  再测一点：尽早让真实用户参与可用性测试和评估。
+- Iterate continuously until a good design is achieved.
+  不断迭代（Iterate），直到达成优秀的设计。
+
+### 3. Essential Difference: Waterfall vs. HCI Framework (核心区别对比)
+- The essential difference between the Waterfall approach and the HCI Framework is **Iteration**.
+  瀑布模型与 HCI 框架之间最本质的区别在于**迭代（Iteration）**。
+
+| Aspect / 维度 | Waterfall Approach / 瀑布模型 | HCI Framework / HCI 框架 |
+| :--- | :--- | :--- |
+| **Process / 流程** | Strictly sequential stages.<br>严格按顺序分阶段推进。 | Iterative cycle (Design → Prototype → Evaluate).<br>迭代循环（设计 → 原型 → 评估）。 |
+| **Driver / 驱动力** | Driven by functional processing requirements.<br>由功能性处理需求驱动。 | Driven by users' needs and tasks (User-centered).<br>由用户需求和任务驱动（以用户为中心）。 |
+| **User Involvement / 用户参与** | Delivers what designers *think* users want.<br>交付设计师*以为*用户想要的东西。 | Involves early testing and evaluation with real users.<br>早期就让真实用户参与测试和评估。 |
+
+---
+
+## 🔥 Part 2: PACT Analysis (Section C Essay 重点)
+
+- Before we even begin a UI design, we must first identify and understand the current situation and assess if any possible improvements can be made.
+  在开始设计用户界面之前，我们必须先识别并了解当前状况，评估是否还有可以改进的地方。
+- PACT Analysis stands for **People, Activities, Contexts, and Technologies**.
+  PACT 分析法代表四个维度：**人（People）、活动（Activities）、情境（Contexts）和技术（Technologies）**。
+
+1. **People (人 / 目标用户):**
+   - Examines target users' physical characteristics such as age, height, and weight.
+     分析目标用户的生理特征，例如年龄、身高和体重。
+   - Considers users' psychological aspects such as memory and mental models.
+     考虑用户的心理特征，例如记忆力和心智模型（Mental Models）。
+   - Evaluates users' skill levels, ranging from novices to experts.
+     评估用户的技能水平，涵盖从新手（Novices）到专家（Experts）。
+
+2. **Activities (活动 / 任务):**
+   - Looks at the users' daily activities, including when they occur and their frequency.
+     关注用户的日常活动，包括活动发生的时间和频率。
+
+3. **Contexts (情境 / 环境):**
+   - Focuses on the physical environment in which the activities take place.
+     重点关注用户执行活动时所处的物理环境。
+
+4. **Technologies (技术):**
+   - Considers the latest available technologies, such as 5G and Generative AI.
+     考虑当前可用的最新技术，例如 5G 和生成式人工智能（Generative AI）。
+
+---
+
+## 📝 Part 3: Core HCI Concepts (Section A Objective 考点)
+
+### 1. What is HCI? (什么是人机交互？)
+- In the past, HCI was known as Man-Machine Interaction (MMI).
+  在过去，HCI 被称为人机交互（Man-Machine Interaction, MMI）。
+- HCI is the study of people and computing, and the way they influence each other (Human + Computer + Interaction).
+  HCI 是研究人与计算技术以及它们之间相互影响方式的学科（人 + 计算机 + 交互）。
+- **Usability** is the main concept in HCI, concerned with making systems safe, easy to learn, and easy to use.
+  **可用性（Usability）**是 HCI 的核心概念，旨在让系统变得安全、易学且易用。
+
+### 2. Goals of HCI (HCI 的三大目标)
+- Increase individual and organizational productivity.
+  提高个人和组织的生产力。
+- Improve safety and reduce health hazards.
+  提高安全性并减少健康危害。
+- Reduce costs associated with the development of user interfaces.
+  降低与开发用户界面相关的成本。
+
+### 3. Evolution of Computing & Interfaces (计算机与界面的演变)
+- **1950s/60s:** Computing resources were expensive and operated by highly trained professionals.
+  **1950/60年代：** 计算资源昂贵，由受过高度专业培训的人员操作。
+- **1970s:** Personal computers and the Command Line Interface (CLI) emerged.
+  **1970年代：** 个人电脑和命令行界面（CLI）出现。
+- **1980s:** Graphical User Interface (GUI) arrived, including Xerox Star (first commercial mouse-based GUI), 1984 Macintosh, and 1987 Windows 1.0 & 2.0.
+  **1980年代：** 图形用户界面（GUI）诞生，包括 Xerox Star（首个商用鼠标 GUI）、1984 年的 Macintosh 以及 1987 年的 Windows 1.0 和 2.0。
+- **1990s/2000s:** Computing resources became cheap and operated by non-computer experts.
+  **1990/2000年代：** 计算资源变得廉价，由非计算机专业人士操作。
+- **Present–Future:** Ubiquitous / Pervasive Computing (computing embedded everywhere).
+  **现在至未来：** 普适计算 / 无处不在的计算（Ubiquitous / Pervasive Computing）。
+
+### 4. User Interface (UI) & Human (用户界面与人)
+- **UI** is the part of the product, system, or software that users **SEE, HEAR, and TOUCH**.
+  **用户界面（UI）**是产品、系统或软件中用户能够**看到、听到和触摸到**的部分。
+- In a standard PC, UI includes the screen, keyboard, mouse, and speakers; in other systems, it includes microphones, buttons, lights, hand-tracking gloves, and eye trackers.
+  在标准电脑中，UI 包括屏幕、键盘、鼠标和扬声器；在其他系统中，还包括麦克风、按钮、指示灯、手部追踪手套和眼动追踪器。
+- **Human** users are limited in their capacity to process information, which has important implications for design.
+  **人类**用户处理信息的能力是有限的，这对系统设计有着重要影响。
+
+### 5. Usability (可用性 — ISO 9241-11:2018)
+- Usability is defined as the **effectiveness, efficiency, and satisfaction** with which specified users achieve specified goals in particular environments.
+  可用性被定义为：特定用户在特定环境中，实现特定目标时的**有效性、效率和满意度**。
+- Usability is a quality attribute that assesses how easy user interfaces are to use.
+  可用性是一项用于评估用户界面有多容易使用的质量属性。
+
+#### The 3 Core Components of Usability (可用性三要素)
+1. **Effectiveness (有效性):**
+   - The completeness and accuracy with which users achieve specified goals (desired output = actual output).
+     用户实现特定目标的完整性和准确性（期望输出 = 实际输出）。
+   - Key question: *"Can users use the system to do the work they need to do?"*
+     核心问题：*“用户能否使用该系统完成他们需要做的工作？”*
+2. **Efficiency (效率):**
+   - The resources used (time, human effort, costs, materials) in relation to the results achieved.
+     所消耗的资源（时间、人力、成本、材料）与所达成结果之间的比率。
+   - Concerned primarily with how quickly a task can be completed once users have learned the design.
+     主要关注用户学会设计后，完成任务的速度有多快。
+3. **Satisfaction (满意度):**
+   - The user's physical, cognitive, and emotional responses when the system meets their needs and expectations.
+     当系统满足用户的需求和期望时，用户在生理、认知和情感上的反应。
+   - Measures the comfort, acceptability, and pleasantness of using the design.
+     衡量使用该设计时的舒适度、可接受度和愉悦感。
+
+#### Benefits of Good Usability (高可用性的好处)
+- **For Developers (对开发者):** Minimize customer support costs, reduce training time, and build a good reputation.
+  **对开发者：** 最小化客户支持成本、减少培训时间、建立良好口碑。
+- **For Users (对用户):** Increase productivity, reduce learning time, reduce errors, and reduce stress.
+  **对用户：** 提高生产力、缩短学习时间、减少错误、减轻压力。
+
+#### Effects of Poor UI Design / Usability Problems (糟糕 UI 设计的后果)
+- Causes users to make more errors, experience unnecessary anxiety and inconvenience, and suffer decreased productivity.
+  导致用户犯更多错误、产生不必要的焦虑和不便，并降低用户生产力。
+- Makes the product difficult to use and learn, causing it to be perceived as low quality and low value.
+  使产品难以使用和学习，导致用户认为该产品质量差、价值低。
+
+### 6. User Experience (UX — ISO 9241-210:2010)
+- UX is a person's perceptions and responses resulting from the use and/or anticipated use of a product, system, or service.
+  用户体验（UX）是一个人因使用和/或预期使用某产品、系统或服务而产生的感知与反应。
+- UX encompasses qualities such as being enjoyable, fun, entertaining, helpful, motivating, aesthetic, rewarding, emotionally fulfilling, and informative.
+  UX 涵盖的感受包括：愉悦、有趣、娱乐性、有帮助、有激励感、美观、有回报感、情感满足以及信息丰富等。
+
+### 7. Disciplines Contributing to HCI (对 HCI 有贡献的学科)
+- *"It is not possible to design effective interactive systems from one discipline in isolation."* — Alan Dix.
+  *“仅靠单一学科孤立地设计出有效的交互系统是不可能的。”* —— Alan Dix。
+- **Computer Science (计算机科学):** Studies software construction and provides knowledge about the capabilities and limitations of technology.
+  **计算机科学：** 研究软件构建，提供关于技术能力与局限性的知识。
+- **Cognitive Psychology (认知心理学):** Studies how information is processed and represented in the mind, providing knowledge about the capabilities and limitations of users.
+  **认知心理学：** 研究信息在人脑中如何处理和表征，提供关于用户能力与局限性的知识。
+- **Ergonomics / Human Factors (人体工程学/人因工程):** Studies humans in relation to their working environment to design tools and environments that suit users (rather than forcing users to adapt).
+  **人体工程学/人因工程：** 研究人与工作环境之间的关系，指导如何设计适合用户的工具和工作环境（而不是反过来让用户迁就环境）。
+- **Social and Organizational Psychology (社会与组织心理学):** Helps designers understand the social and workplace context of users.
+  **社会与组织心理学：** 帮助设计师理解用户所处的社会和组织工作环境。
