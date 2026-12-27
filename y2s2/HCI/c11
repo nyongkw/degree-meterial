@@ -1,0 +1,85 @@
+# Chapter 11: Ergonomics, Health & Safety (人体工程学、健康与安全)
+
+> **Exam Scope Alignment / 考试范围对应**
+> - **Section A (Objective 选择题 — 20%):** **ONLY tested here (Cover ALL topics).** Focus on definitions, goals, health issues (RSI, Eye Disorders, Back/Shoulder Pain), and exact numbers (`>167 keystrokes/min`, `18"–24"` screen distance).
+> - **Section B & C:** Not explicitly listed as essay topics — no need to memorize long essays for this chapter.
+
+---
+
+## 🪑 1. Definition, Goals & Impact of Ergonomics (定义、目标与影响)
+
+- **Definition of Ergonomics (人体工程学定义):** The study of human beings in relationship to their working environment and the engineering of that environment for **comfort, efficiency, and safety**.
+  研究人与工作环境之间的关系，并对该环境进行工程设计以实现**舒适、高效与安全**的学科。
+
+- **Three Goals of Ergonomics (人体工程学的三大目标):**
+  1. To make the work more **comfortable**. / 让工作更加**舒适**。
+  2. To improve workers' **productivities**. / 提高员工的**生产力**。
+  3. To improve both **health and safety**. / 同时提升**健康与安全**水平。
+
+### Ergonomically Correct vs. Incorrect Environments (符合 vs. 不符合人体工程学对比)
+
+| Environment / 环境 | Impact on Employees / 对员工的影响 |
+| :--- | :--- |
+| **Well-Designed**<br>(Ergonomically Correct / 符合人体工程学) | • Happier and healthier.<br>• Produce better work.<br>• **Quit job less frequently**.<br>• 更开心、更健康；工作产出更好；**离职率更低**。 |
+| **Poorly Designed**<br>(Ergonomically Incorrect / 不符合人体工程学) | Long-term computer use can cause illnesses and injuries, such as:<br>• **Repetitive Strain Injury (RSI)**<br>• **Eye disorders**<br>• **Back & shoulder pain**<br>长期使用电脑会导致多种职业病与损伤，如：**重复性劳损（RSI）**、**眼部疾病**、**背痛与肩痛**。 |
+
+---
+
+## 🩺 2. Common Computer-Related Health Issues (常见电脑相关健康问题 — 选择题高频)
+
+### A. Repetitive Strain Injury (RSI / 重复性劳损)
+- **Definition:** A type of injury caused by **repeated movement** over a long period of time (e.g., keyboard operators performing the same tasks repeatedly).
+  **定义：** 长时间**重复相同动作**所导致的损伤（例如长期重复打字的键盘操作员）。
+- **Risk Threshold (关键数字考点):** Typing at **`> 167 keystrokes per minute`** can put operators at risk of RSI.
+  打字速度超过 **每分钟 167 次击键（`>167 keystrokes/min`）** 会让操作员面临 RSI 风险。
+- **Preventive Measures (预防措施):**
+  1. Keep typing speed at a reasonable level. / 将打字速度保持在合理水平。
+  2. Take **regular breaks** from repetitive tasks (to give your body a rest). / 从重复性任务中**定期休息**（让身体得到恢复）。
+  3. Consider **job re-design**. / 考虑**重新设计工作内容**。
+
+### B. Eye Disorders (眼部疾病)
+- **Examples / Symptoms (症状例子):** Sore eyes, blurred vision, red and watering eyes.
+  眼睛酸痛、视力模糊、眼睛发红及流泪。
+- **Six Main Causes (六大诱因):**
+  1. Poor contrast. / 屏幕对比度差。
+  2. Very small font size. / 字体过小。
+  3. Lighting is too bright or too dull. / 照明过亮或过暗。
+  4. Flicker on the screen. / 屏幕闪烁。
+  5. User is too close to the screen. / 用户距离屏幕过近。
+  6. Focusing on something at a **fixed distance** for a long time. / 长时间注视**固定距离**的物体。
+- **Tip (护眼工具示例):** Using screen color-temperature tools (e.g., *f.lux*) helps reduce eye strain.
+  使用屏幕色温调节工具（如 *f.lux*）有助于减轻眼部疲劳。
+
+### C. Back and Shoulder Pain (背部与肩部疼痛)
+- Caused by poor sitting posture and poorly adjusted workstations during prolonged computer use.
+  由长时间使用电脑时的不良坐姿以及未正确调节的办公设备所引起。
+
+---
+
+## 🏢 3. The Office Environment & Workstation Setup (办公环境与工位设置 — 选择题必考细节)
+
+### Office Environment Factors (办公环境三大因素)
+
+| Factor / 因素 | Guidelines & Impact / 准则与影响 |
+| :--- | :--- |
+| **Lighting (照明)** | Provide adequate lighting to perform tasks without discomfort or eyestrain; **the more detail the user needs to see, the more important lighting is**. / 提供充足照明以防不适或眼疲劳；**用户需要看的细节越多，照明就越重要**。 |
+| **Noise Level (噪音)** | Maintain noise at a comfortable level; excessive noise can cause **stress, higher blood pressure, and poor concentration**. / 保持舒适的噪音水平；过大噪音会导致**压力增大、血压升高及注意力不集中**。 |
+| **Temperature (温度)** | Keep office temperature in a comfortable range; performance will be affected at **extremely high or low temperatures**. / 保持舒适室温；**过高或过低的温度**都会影响工作效率。 |
+
+### Working Places, Tables & Chairs (工位与桌椅标准 — 重点记数字与位置)
+1. **Monitor / Screen (显示器):**
+   - The **top of the screen** should be positioned at **eye level**.
+     **屏幕顶部**应与**视线齐平**。
+   - Keep the screen at a distance of **`18" – 24"`** (18 to 24 inches) from the face.
+     屏幕距离面部应保持在 **`18–24 英寸`**。
+2. **Keyboard (键盘):**
+   - Keep at **elbow height** and ensure it can be easily moved around the desk to find the most comfortable position.
+     键盘应置于**手肘高度**，且能在桌面上灵活移动以找到最舒适的位置。
+   - **Purpose:** Prevents **stress on the wrist**. / **目的：** 防止**手腕劳损/受压**。
+3. **Tables & Chairs (桌椅):**
+   - The seat should be **padded for comfort, but firm** to maintain a good posture.
+     座椅应**带有软垫以保证舒适，但同时具备足够支撑力（结实）**以维持良好坐姿。
+   - There should be **enough space under the desk** (for legs).
+     **桌下应有足够空间**（供腿部活动）。
+   - The edges of tables should be **smooth and rounded**.
+     桌子边缘应**光滑且呈圆角**。
