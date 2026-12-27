@@ -1,0 +1,160 @@
+# Chapter 4: Users — Cognitive Capabilities
+
+> **Exam Scope Alignment / 考试范围对应**
+> - **Section A (Objective 选择题 — 20%):** Covers all topics, including Mental Models, Metaphors, Cultural Associations, and key numbers.
+> - **Section B (Essay 论述题 — 40%):** **HIGH PRIORITY** — Focus heavily on **Cognitive Aspects (Attention, Perception & Recognition, Memory)** and their **Design Guidelines**.
+> - **Section C (Essay 界面设计 — 40%):** **HIGH PRIORITY** — Must know how to apply **Gestalt Laws** when designing or justifying a UI.
+
+---
+
+## 🧠 1. Overview: Cognition (认知概述)
+
+- Interacting with technology is a cognitive process, so designers must account for users' cognitive processes and limitations.
+  与技术交互本质上是一个认知过程，因此设计师必须考虑用户的认知过程和认知局限。
+- **Cognition** is a term used to describe the **interpretation** of information in the mind.
+  **认知（Cognition）**是用来描述大脑对信息进行**解释/理解（Interpretation）**的术语。
+- Cognitive flow: Receive info (eyes, ears, touch, etc.) → **INTERPRET** → Plan an action → Execute the action.
+  认知流程：接收信息（眼、耳、触觉等）→ **解释理解** → 规划动作 → 执行动作。
+- **Why understand the user's cognition?**
+  **为什么要理解用户的认知？**
+  1. To provide knowledge about what users can and cannot be expected to do.
+     了解用户能做到什么、不能被期望做到什么。
+  2. To identify and explain the nature and causes of problems users encounter.
+     识别并解释用户遇到问题的本质与原因。
+  3. To apply related theories, models, and methods that lead to better interactive products.
+     应用相关理论、模型和方法，从而设计出更好的交互产品。
+- **Core Cognitive Aspects:** Attention, Perception & Recognition, Memory, Reading/Speaking/Listening, and Problem-solving/Planning/Reasoning/Decision-making/Learning.
+  **核心认知方面：** 注意力、感知与识别、记忆、读/说/听，以及问题解决/规划/推理/决策/学习。
+- The **3 most relevant** aspects to interaction design are **Attention**, **Perception & Recognition**, and **Memory**.
+  与交互设计**最相关的 3 个方面**是：**注意力、感知与识别、记忆**。
+
+---
+
+## 🎯 2. Attention (注意力 — Section B Essay 重点)
+
+### Definition & Concept (定义与概念)
+- **Attention** allows us to focus on information that is relevant to what we are doing (involving audio and/or visual senses).
+  **注意力**使我们能够专注于与当前任务相关的信息（涉及听觉和/或视觉感官）。
+- Information at the interface should be structured to capture users' attention, e.g., using perceptual boundaries (windows), color, reverse video, sound, and flashing lights.
+  界面上的信息应该经过结构化设计以吸引用户注意，例如使用感知边界（窗口）、颜色、反白显示、声音和闪烁灯光。
+- **Tullis (1987) Experiment:** Users took an average of **5.5 seconds** to search a poorly structured screen, compared to **3.2 seconds** on a well-structured screen with proper grouping and spacing.
+  **Tullis (1987) 实验：** 用户在排版杂乱的屏幕上搜索信息平均耗时 **5.5 秒**，而在经过合理分组和留白的屏幕上只需 **3.2 秒**。
+
+### Design Guidelines for Attention (注意力的设计准则 — 必背)
+1. **Make information noticeable** when it needs attending.
+   在信息需要被关注时，让它足够显眼。
+2. **Use techniques that make things stand out**, such as color, ordering, spacing, underlining, sequencing, and animation.
+   使用能让内容脱颖而出的技巧，例如颜色、排序、间距、下划线、顺序排列和动画。
+3. **Avoid cluttering the interface** (e.g., clean layouts like Google or DuckDuckGo vs. overcrowded screens like messy live tiles).
+   避免界面杂乱拥挤（例如简洁的 Google、DuckDuckGo 对比信息过载的界面）。
+4. **Arrange menu choices and information in a pleasing and/or logical way.**
+   以美观且/或符合逻辑的方式排列菜单选项和信息。
+5. **Use proper alignment and layout** (e.g., aligning numbers by decimal points makes it much easier to scan and find the largest value).
+   使用恰当的对齐与布局（例如按小数点对齐数字，能让用户更轻松地扫描并找出最大值）。
+
+---
+
+## 👁️ 3. Perception & Recognition (感知与识别 — Section B Essay 重点)
+
+### Definition (定义)
+- **Perception** is the ability to see, hear, or become aware of something through the senses.
+  **感知（Perception）**是通过感官看、听或意识到事物的能力。
+- The obvious design implication is to create representations that are readily perceivable (e.g., clear text and easily distinguishable icons).
+  显而易见的设计启示是：将信息呈现形式设计得易于感知（例如清晰的文字和易于区分的图标）。
+
+### Design Guidelines for Perception (感知的设计准则 — 必背)
+1. **Perceptible & Recognizable:** Representations of information need to be designed to be easily perceived and recognized.
+   **易于感知与识别：** 信息的呈现形式必须设计得易于被察觉和辨认。
+2. **Distinguishable Icons:** Icons and other graphical representations should enable users to readily distinguish their meaning (e.g., standard share icons).
+   **易区分的图标：** 图标和其他图形表征应让用户一眼就能分辨其含义（例如通用的分享图标）。
+3. **Bordering & Spacing:** Bordering and spacing are effective visual ways of grouping related information.
+   **边框与留白：** 使用边框和间距是对相关信息进行视觉分组的有效方式。
+4. **Legibility & Sufficient Contrast:** Text must be legible and distinguishable from the background by ensuring sufficient **contrast** (the difference between light emitted from the foreground and background).
+   **可读性与足够对比度：** 必须确保前景与背景之间有足够的**对比度**（前景光与背景光的亮度差），使文字清晰可读且易于与背景区分。
+5. **Font Consistency:** Stick to the same type of font, because mixing too many different fonts on a screen leads to a jumbled effect.
+   **字体一致性：** 坚持使用同一种字体，因为在同一屏幕上混用过多字体会造成杂乱无章的视觉效果。
+
+---
+
+## 🧩 4. Gestalt Laws of Perception (格式塔感知定律 — Section C Essay 必考)
+
+- The mind understands external stimuli as a **whole** rather than just the sum of their individual parts ("The whole is greater than the sum of its parts").
+  大脑将外部刺激理解为一个**整体**，而不仅仅是各个独立部分的简单相加（“整体大于部分之和”）。
+- The 4 key Gestalt grouping laws covered in this course (note: Gestalt laws are not limited to these 4):
+  本课程涵盖的 4 个核心格式塔分组定律（注：格式塔定律不仅限于这 4 个）：
+
+| Gestalt Law / 定律 | Definition & Mechanism / 定义与机制 | UI Design Application / 界面设计应用 |
+| :--- | :--- | :--- |
+| **1. Proximity (接近性)** | Objects appearing close together in space or time tend to be perceived as a group.<br>在空间或时间上靠得近的物体，往往会被感知为同一组。 | Place related UI items close together; leave enough white space between unrelated items.<br>将相关界面元素放近一些；在不相关元素之间留出足够间距。 |
+| **2. Continuity (连续性)** | The mind perceives smooth, continuous patterns as one unit and automatically fills in missing segments.<br>大脑会将平滑连续的图案视为一个整体，并自动补全缺失部分。 | Eyes naturally follow elements arranged along a continuous line, or elements following logically/temporally (e.g., navigation bars, progress steps).<br>视线会自然跟随沿连续线条排列，或在逻辑/时间上连续的元素（如导航栏、步骤条）。 |
+| **3. Similarity (相似性)** | Elements that appear similar (same color, shape, or size) are perceived as one unit belonging together.<br>外观相似（颜色、形状或大小相同）的元素会被感知为属于同一类。 | Use consistent colors or shapes to group UI elements that belong to the same category or function.<br>使用统一的颜色或形状将同类别或同功能的界面元素归为一组。 |
+| **4. Figure-Ground (图形-背景)** | The mind automatically separates the visual field into a foreground (figure) and a background (ground).<br>大脑会自动将视野分离为前景（图形）和背景。 | Ensure clear contrast between interactive elements/pop-ups (figure) and the underlying page (ground).<br>确保交互元素/弹窗（前景）与底层页面（背景）之间有清晰的视觉区分。 |
+
+---
+
+## 💾 5. Memory (记忆 — Section B Essay 重点)
+
+### 3 Types of Human Memory (人类记忆的 3 种类型)
+- Overtaxing a user's memory can lead to **inefficiency, anxiety, and stress**.
+  过度消耗用户的记忆会导致**效率低下、焦虑和压力**。
+1. **Sensory Memory (SM / 感觉记忆):** An area of conscious memory that deals with immediate information from the senses (eyes, ears, nose, haptic channel, etc.).
+   处理来自感官（眼、耳、鼻、触觉通道等）即时信息的意识记忆区。
+2. **Short-Term Memory / Working Memory (STM/WM / 短期记忆/工作记忆):** Holds **limited information ($7 \pm 2$ chunks)** for a very short period of time (George Miller, 1956).
+   只能在极短时间内保存**有限的信息（$7 \pm 2$ 个组块）**（George Miller, 1956）。
+3. **Long-Term Memory (LTM / 长期记忆):** Stores information that can be retrieved over very long periods of time.
+   存储可在极长时间内被提取的信息的记忆区。
+
+### Comparison: STM vs. LTM (短期记忆 vs 长期记忆对比)
+
+| Feature / 特征 | Short-Term Memory (STM) / 短期记忆 | Long-Term Memory (LTM) / 长期记忆 |
+| :--- | :--- | :--- |
+| **Capacity / 容量** | **Limited** ($7 \pm 2$ chunks / 有限，$7 \pm 2$ 组块) | **Infinite** (无限) |
+| **Access Speed / 提取速度** | Accessed **rapidly** (提取迅速) | **Time is needed** to retrieve info (提取需要时间) |
+| **Decay / 遗忘特性** | **Decays (lost) rapidly** (迅速衰减/丢失) | Can become **less accessible** after a long period (长时间后变得较难提取) |
+| **UI Impact / 界面影响** | Do not overload with too many items at once.<br>不要一次性呈现过多需要记住的项目。 | Any system requiring users to recall from LTM will **slow them down**.<br>任何需要用户从长期记忆中回忆的系统都会**拖慢操作速度**。 |
+
+### Recognition vs. Recall (识别 vs 回忆 — 核心考点)
+- People do not remember everything, and **context** (where and when) heavily affects memory.
+  人类无法记住所有事情，**情境（时间、地点）**会极大影响记忆。
+- Humans are much better at **recognizing** things than **recalling** things, and usually remember **images better than words** (**GUI > CLI**).
+  人类**识别（Recognition）**事物的能力远强于**回忆（Recall）**，且通常对**图像的记忆优于文字**（因此 **GUI 优于 CLI**）。
+- **Command-based interfaces (CLI)** force users to **recall** exact command names from memory.
+  **命令行界面（CLI）**强迫用户从记忆中**回忆**准确的命令名称。
+- **GUIs** provide visually-based options (menus, icons, lists of visited URLs, song titles) that support **recognition** memory.
+  **图形用户界面（GUI）**提供可视化选项（菜单、图标、浏览历史列表、歌名等），有效支持**识别**记忆。
+
+### Design Guidelines for Memory (记忆的设计准则 — 必背)
+1. **Promote Recognition over Recall:** Design interfaces with visible options and simple procedures rather than forcing users to memorize commands.
+   **提倡“识别”而非“回忆”：** 通过可见选项和简化流程设计界面，而不是强迫用户死记命令。
+2. **Provide Multiple Encoding Ways:** Help users remember where digital info is stored using **categories, color, flagging, and time stamping**.
+   **提供多种信息编码方式：** 利用**分类、颜色标记、旗标（Flagging）和时间戳**帮助用户记住数字信息的存储位置。
+3. **Chunking (George Miller, 1956):** Group pieces of information into meaningful sections so they form a single item to be remembered; ideal when specific information must be memorized for later use (e.g., grouping phone or credit card digits).
+   **组块化（Chunking）：** 将零散信息分组归类为有意义的区块，使其成为一个记忆单元；非常适合需要记住特定信息的场景（如电话号码或银行卡号分段显示）。
+
+---
+
+## 🗺️ 6. Mental Models & Metaphors (心智模型与隐喻 — Section A 选择题考点)
+
+### Mental Models (心智模型)
+- People form **mental models** of how things work (e.g., how a car starts, how an ATM works, how a computer boots), allowing them to make **predictions** and **inferences** — especially with unfamiliar systems or unexpected situations.
+  人们会对事物的运作方式形成**心智模型**（如汽车启动、ATM 运作、电脑开机），借此做出**预测**和**推理**——尤其是在面对陌生系统或突发状况时。
+- Users develop mental models through **learning and using** a system (knowing what to do next and how it works).
+  用户通过**学习和使用**系统来建立心智模型（知道下一步该做什么以及系统如何运作）。
+- **Design Goals:** Either make the system **conform** to users' existing mental models, or **improve** users' mental models so they accurately reflect the system.
+  **设计目标：** 要么让系统**符合**用户现有的心智模型，要么**引导改善**用户的心智模型，使其准确反映系统逻辑。
+- **Theory Limitation (Rogers et al., 1992):** Mental models are hard to capture and validate because they are built **"on-the-fly"**, and merely asking a user about their mental model can modify the model itself.
+  **理论局限性（Rogers et al., 1992）：** 心智模型很难被捕捉和验证，因为它们是**“即时构建（on-the-fly）”**的，而且仅仅询问用户的心智模型就可能改变该模型本身。
+
+### Interface Metaphors (界面隐喻 / Transfer Effect)
+- **Metaphors (Transfer Effect)** describe unfamiliar digital concepts/systems in terms of familiar real-world elements (e.g., computer **files and folders**).
+  **隐喻（迁移效应）**通过现实生活中熟悉的元素来描述陌生的数字概念或系统（例如电脑里的**文件和文件夹**）。
+- **Limitations of Metaphors (隐喻的局限性):**
+  1. **Poor Scalability:** Metaphors do not scale well; what works for a simple program fails as complexity grows (e.g., too many file icons on a desktop become clumsy).
+     **扩展性差：** 隐喻难以随规模扩展；在简单程序中好用的隐喻，在系统变复杂后会失效（例如桌面堆满文件图标会变得非常笨拙难用）。
+  2. **Can Be Misleading:** Icons or metaphors can cause ambiguity (e.g., an airplane icon might confuse users between "checking flight arrival" vs. "making reservations").
+     **可能产生误导：** 图标或隐喻容易引起歧义（例如一个飞机图标会让用户分不清是“查询航班到达”还是“预订机票”）。
+  3. **Cultural Association Differences:** Metaphors fail if the user does not share the same cultural background as the designer:
+     **文化联想差异：** 如果用户与设计师的文化背景不同，隐喻很容易失效：
+     - **Light switches (电灯开关):** America: down = OFF; Britain: down = ON. / 美国向下是关，英国向下是开。
+     - **White color (白色):** China: funeral; America: wedding. / 中国代表葬礼，美国代表婚礼。
+     - **Stock market colors (股市颜色):** China: red = up, green = down; America: green = up, red = down. / 中国红涨绿跌，美国绿涨红跌。
