@@ -1,0 +1,225 @@
+# Chapter 2: User Analysis & Task Analysis
+
+> **Exam Scope Alignment / 考试范围对应**
+> - **Section C (Essay 重点):** Data Gathering, Personas, Scenarios, HTA (Hierarchical Task Analysis)
+> - **Section A (Objective 选择题):** User Analysis (3 Questions), User Types & Design Guidelines, Requirements Types, Environment Analysis, Other Analysis Tools
+
+---
+
+## 🔥 Part 1: Data Gathering for Requirements (Section C Essay 重点)
+
+### 1. Types of Requirements (需求类型)
+- **Functional Requirements:** Describe *what* the system should do (e.g., save historical data).
+  **功能性需求：** 描述系统应该做*什么*（例如：保存历史数据）。
+- **Non-functional Requirements:** Describe *how* the system works (e.g., usability goals, response time).
+  **非功能性需求：** 描述系统*如何*运行（例如：可用性目标、响应时间）。
+
+### 2. Data Gathering Techniques (需求数据收集方法)
+
+#### 1) Interviews (访谈)
+- Users who personally utilize the product to accomplish a goal (not their managers or support team) should be the main focus.
+  亲自使用产品以完成目标的真实用户（而不是他们的经理或支持团队）应成为访谈的核心对象。
+- Interviewing both current and potential users reveals how prior experience affects user behavior and thinking.
+  同时访谈现有用户和潜在用户，可以揭示使用旧版本的经验如何影响用户的行为和思维。
+- Key information to learn from interviews:
+  访谈需要收集的核心信息包括：
+  - **Context & Workflow:** When, why, and how the product fits into their lives or workflow.
+    **情境与工作流：** 产品在何时、为何以及如何融入他们的生活或工作流程。
+  - **Domain Knowledge:** What users need to know to do their jobs.
+    **领域知识：** 用户为了完成工作需要掌握哪些专业知识。
+  - **Goals & Motivations:** Why users use the product.
+    **目标与动机：** 用户使用该产品的目的和动力。
+  - **Mental Model:** How users think about their tasks and what expectations they have about the product.
+    **心智模型：** 用户如何理解自己的工作和活动，以及他们对产品的期望。
+  - **Problems & Frustrations:** Pain points with current or analogous systems.
+    **痛点与挫折：** 使用当前产品（或类似系统）时遇到的问题和不满。
+
+#### 2) Focus Groups (焦点小组)
+- Representative users matching target demographic segments are gathered in a room and asked a structured set of questions with structured choices.
+  将符合目标市场人口特征的代表性用户聚集在一个房间里，向他们提出一系列结构化问题并提供结构化选项。
+
+#### 3) Card Sorting (卡片分类法)
+- A technique to understand how users organize information and concepts, uncovering part of their mental model.
+  一种用于理解用户如何组织信息和概念的技术，有助于揭示用户心智模型的某一方面。
+- Performed by asking users to sort a deck of cards, each containing a piece of functionality or information related to the product or website.
+  具体做法是让用户对一组卡片进行分类，每张卡片上写有与产品或网站相关的某项功能或信息。
+
+#### 4) Questionnaires (问卷调查)
+- **Advantage:** Gives feedback from the user's point of view; if reliable and used properly, it provides a trustworthy sample of the whole user population.
+  **优点：** 从用户视角获取反馈；如果问卷可靠且使用得当，可以作为整个用户群体的可信样本。
+- **Disadvantage:** Requires significant time and effort to design a reliable questionnaire.
+  **缺点：** 设计一份可靠的问卷需要耗费大量时间和精力。
+- **Reliability:** The ability of a questionnaire to give the same results when filled out by like-minded people in similar circumstances.
+  **信度（可靠性）：** 指想法相似的人在相似情境下填写同一份问卷时，能够得出一致结果的能力。
+- Common question formats include **Likert scale** and **Check boxes**.
+  常见的问卷题型包括**李克特量表（Likert scale）**和**复选框（Check boxes）**。
+
+#### 5) Observation (观察法)
+- Most people cannot accurately assess their own behaviors, especially when removed from the context of their activities.
+  大多数人无法准确评估自己的行为，尤其是在脱离实际活动情境时。
+- An investigator watches users working in a field study and takes notes on the activities taking place.
+  研究人员在实地研究中观看用户工作，并记录实际发生的活动。
+- **Direct Observation:** The investigator is physically present during the task.
+  **直接观察：** 研究人员在任务执行期间亲临现场。
+- **Indirect Observation:** The task is viewed through other means, such as a video recorder.
+  **间接观察：** 通过其他方式（如录像机）来观看任务过程。
+- It is useful for studying currently executed tasks and processes, though it can be **obtrusive** (users may alter their behavior because they know they are being watched).
+  它适用于研究当前正在执行的任务和流程，但可能具有**干扰性**（用户可能会因为意识到有人观察而改变行为）。
+
+#### 6) Other Methods (其他方法)
+- **Diary studies** (users log their own activities) and **Web traffic analytics** (analyzing user click/visit data).
+  **日记研究法**（用户自行记录日常活动）和**网站流量分析**（分析用户的点击与访问数据）。
+
+---
+
+## 🔥 Part 2: Personas (用户画像 — Section C Essay 重点)
+
+### 1. Why Model the User? (为什么要建立用户模型？)
+- Models represent complex structures and relationships to help designers better understand, discuss, and visualize them.
+  模型用于呈现复杂的结构和关系，帮助设计师更好地理解、讨论和可视化这些信息。
+- Without models, designers are left trying to make sense of unstructured, raw data without any organizing principle.
+  没有模型，设计师只能面对一堆杂乱无章的原始数据，缺乏组织原则。
+- **Personas** are user models that represent users' relationships with the physical world, environment, and product.
+  **用户画像（Personas）**是一种用户模型，用来展现用户与物理世界、环境以及产品之间的关系。
+
+### 2. What is a Persona? (什么是用户画像？)
+- Personas are user models represented as specific, individual human beings; they are **not actual people**, but are synthesized directly from real-world observations of real people.
+  用户画像是以具体、独立个体形式呈现的用户模型；他们**并非真实存在的某个人**，而是直接从对真实用户的实地观察中提炼合成的。
+- Supporting data for creating personas includes interviews, market research (focus groups, surveys), market-segmentation models, and literature reviews/previous studies.
+  支持创建用户画像的数据来源包括：访谈、市场调研（焦点小组、问卷）、市场细分模型以及文献综述和过往研究。
+- *Design Lesson:* Trying to design a product that pleases every possible user results in a product with every feature that pleases nobody.
+  *设计启示：* 试图设计一个迎合所有用户的产品，最终只会做出一个堆满功能却谁也不满意的产品。
+
+### 3. Personas ARE vs. Personas ARE NOT (用户画像“是什么”与“不是什么”)
+
+| Personas are NOT / 用户画像不是…… | Personas ARE / 用户画像是…… |
+| :--- | :--- |
+| What people tell you about themselves.<br>人们口头上告诉你的关于他们自己的话。 | **What you observe.**<br>**你实际观察到的行为。** |
+| About customer likes or dislikes.<br>仅仅关于顾客的个人喜好或厌恶。 | **About what frustrates or satisfies a customer.**<br>**关于什么让顾客感到挫败或满意。** |
+| A job description or a documentary about a person.<br>一份岗位说明书或某人的纪录片。 | **About skills, attitude, motivation, environment, and goals.**<br>**关于用户的技能、态度、动机、环境和目标。** |
+| A job description.<br>职位描述。 | **Presenting behavior patterns.**<br>**呈现用户的行为模式。** |
+
+### 4. Types of Personas (用户画像的三大类型)
+1. **Marketing Personas (营销画像):**
+   - Focus on demographics, buying motivations, shopping preferences, marketing messages, and media habits.
+     关注人口统计信息、购买动机、购物偏好、营销信息和媒体使用习惯。
+   - Good for determining which customers will be receptive to products/messages and evaluating potential ROI.
+     适用于判断哪些客户会接受特定产品或营销信息，以及评估产品的潜在投资回报率（ROI）。
+2. **Proto-personas (原型画像 / 假定画像):**
+   - Used when there is no budget or time to create true research-based personas.
+     在没有足够资金或时间做真实调研时使用。
+   - Based on secondary research and mostly built on assumptions.
+     基于二手资料研究，且大部分建立在假设之上。
+3. **Design Personas (设计画像):**
+   - Focus on user goals, current behavior, and pain points (rather than buying or media habits).
+     关注用户目标、当前行为和痛点（而非购买或媒体习惯）。
+   - Based on field research and real people.
+     基于实地调研和真实用户。
+
+### 5. Creating a Persona (如何创建用户画像)
+- **Minimum details to bring a persona to life:** First and last name, picture, and demographics (age, location, gender, job title, etc.).
+  **让画像生动起来的最基本要素：** 姓名、照片、人口统计特征（年龄、地点、性别、职位等）。
+- **Key behavior variables to identify:**
+  **需要识别的核心行为变量：**
+  - **Activities:** What the user does, including frequency and volume.
+    **活动：** 用户做什么，以及频率和工作量。
+  - **Attitudes:** How the user thinks about the product domain and technology.
+    **态度：** 用户对产品领域和技术的看法。
+  - **Motivations / Goals:** Why the user is engaged in the product domain.
+    **动机/目标：** 用户参与该产品领域的原因。
+  - **Skills:** The user's capabilities related to the product domain and technology.
+    **技能：** 用户在产品领域和技术方面的能力水平。
+  - **Pain points / Frustrations:** What annoys or blocks the user.
+    **痛点/挫折：** 让用户感到困扰或受阻的地方。
+
+---
+
+## 🔥 Part 3: Scenarios & Environment Analysis (场景与环境分析 — Section C Essay 重点)
+
+### 1. Scenarios (使用场景)
+- After creating personas, designers use them to develop stories/scenarios to imagine user interactions, define requirements, and ultimately design the product.
+  创建用户画像后，设计师利用画像编写故事/场景，以设想用户交互过程、定义需求，并最终设计产品。
+- A **scenario** is an informal narrative description of a specific interaction, usually within a real-world setting.
+  **场景（Scenario）**是对特定交互过程的非正式叙事描述，通常设定在真实世界环境中。
+- It is used to represent a task and focuses on describing **how users accomplish tasks**.
+  它用于表现任务，重点描述**用户如何完成任务**。
+- It consists of an **environmental setting** and includes **agents or actors (the persona)**.
+  它包含**环境背景**以及**行动者/角色（即用户画像）**。
+- Scenario content and context are derived from the Research phase and analyzed during the Modelling phase.
+  场景的内容和情境来源于调研阶段收集的信息，并在建模阶段进行分析。
+
+### 2. Environment Analysis (环境分析)
+- Scenarios map out the broad context and high-level actions from the user's perspective so requirements can be systematically identified.
+  场景从用户视角勾勒出宏观情境和高层行为，以便系统性地识别用户需求。
+- Environment analysis addresses 5 key questions:
+  环境分析主要回答以下 5 个关键问题：
+  1. In what setting (environment) will the product be used? (e.g., indoor/outdoor, public/private, noisy/quiet)
+     产品将在什么环境中使用？（如室内/室外、公共/私密、嘈杂/安静）
+  2. Will it be used for extended amounts of time?
+     用户是否会长时间连续使用该产品？
+  3. Is the persona frequently interrupted?
+     用户在使用过程中是否经常被打断？
+  4. Are there multiple users on a single workstation or device?
+     是否有多个用户共用同一台工作站或设备？
+  5. With what other products will it be used?
+     该产品需要与哪些其他产品配合使用？
+
+---
+
+## 🔥 Part 4: Task Analysis & HTA (任务分析与层次任务分析 — Section C Essay 重点)
+
+### 1. What is Task Analysis? (什么是任务分析？)
+- Task analysis is mainly used to investigate an **existing situation** by focusing on important activities (tasks).
+  任务分析主要用于调查**现有状况**，重点关注重要活动（任务）。
+- It answers two core questions: *What are people trying to achieve?* and *How are they going about it?*
+  它回答两个核心问题：*人们试图达成什么目标？* 以及 *他们是如何一步步去做的？*
+
+### 2. Hierarchical Task Analysis (HTA / 层次任务分析)
+- HTA is the most popular task modelling technique; it involves breaking a task down into **subtasks**, then **sub-sub-tasks**, and so on.
+  HTA 是最常用的任务建模技术，它将一个任务逐层分解为**子任务**、**次级子任务**等。
+- HTA focuses on **physical and observable actions**, including actions not related to software or an interaction device.
+  HTA 专注于**物理且可观察的动作**，包括与软件或交互设备无关的动作。
+- It starts with a **user goal**, which is examined to identify the main tasks needed to achieve it.
+  它从一个**用户目标**开始，通过剖析该目标来确定实现它所需的主要任务。
+
+#### The 5 Steps of HTA (HTA 的 5 个步骤)
+1. Identify the task to be analysed.
+   确定需要分析的目标任务。
+2. Break this down into subtasks (specified in terms of objectives that collectively cover the whole area of interest).
+   将其分解为子任务（以目标形式表述，且所有子任务合起来应完整覆盖整个任务范围）。
+3. Draw the subtasks as a layered diagram (or list form), ensuring that it is complete.
+   将子任务绘制成层级图（或列表形式），确保内容完整。
+4. Decide upon the level of detail into which to decompose.
+   决定任务分解需要细致到什么程度。
+5. Continue the decomposition process, ensuring that the decompositions and numbering are consistent.
+   持续进行分解，并确保分解逻辑和编号保持一致。
+
+### 3. Uses & Advantages of Task Analysis in HCI (任务分析在 HCI 中的用途与优势)
+- **Primary Use:** Understand how users perform their current job (manual or computerised) so the new system can be arranged to be compatible with their accustomed behaviors.
+  **核心用途：** 了解用户当前如何执行工作（手动或计算机化系统），从而使新系统的设计能够兼容用户已有的操作习惯。
+- **Advantage 1 (Skill Transfer):** Skills learned from the old system can be transferred to the new system; users do not need to alter their approach significantly.
+  **优势 1（技能迁移）：** 用户在旧系统中学到的技能可以迁移到新系统中，无需大幅改变自己的操作方式。
+- **Advantage 2 (Automation):** Helps identify repetitive steps that can be automated or replaced using new technology.
+  **优势 2（发现自动化机会）：** 帮助识别重复性的繁琐步骤，以便用新技术进行自动化处理或替代。
+
+---
+
+## 📝 Part 5: User Analysis & Other Concepts (Section A Objective 考点)
+
+### 1. The 3 Essential Questions of User Analysis (用户分析三问)
+- To design an effective system, we must know: **1) Who are the users? 2) What are the tasks? 3) What is the environment in which the system will operate?**
+  要设计有效的系统，必须弄清三个问题：**1）用户是谁？2）任务是什么？3）系统将在什么环境中运行？**
+- *User Needs Analysis:* Users can be classified by demographics (age, gender), occupational experience (job title, years of experience), educational level, and experience.
+  *用户需求分析：* 用户可按人口统计特征（年龄、性别）、职业经验（职位、工作年限）、教育水平和经验等进行分类。
+
+### 2. Three User Types & How to Design for Them (三大用户类型及设计原则)
+
+| User Type / 用户类型 | Characteristics / 特征 | Design Guidelines / 设计原则 |
+| :--- | :--- | :--- |
+| **Novice Users**<br>新手用户 | Using the system for the first time; unfamiliar with the system, though they may understand the goal (e.g., buying a train ticket online for the first time).<br>首次使用系统；不熟悉操作但明白目标（如首次网购火车票）。 | 1. All initiatives should come from the computer (prompt them like a shy visitor, e.g., `dd/mm/yy`). 主动引导提示。<br>2. Each required input should be brief. 输入应简短。<br>3. No special training necessary. 无需专门培训。<br>4. Clear and unambiguous messages. 系统提示清晰无歧义。<br>5. Small set of options (avoid overwhelming them). 选项精简以防不知所措。<br>6. Sufficient feedback and help. 提供充分的反馈与帮助。 |
+| **Knowledgeable Intermittent Users**<br>有知识但间歇使用的用户 | Irregular users with stable task knowledge, but struggle to remember system operation details (e.g., annual income tax e-filing).<br>不常使用，懂任务逻辑但记不住具体操作细节（如每年报税一次）。 | 1. System should be **consistent**. 系统保持一致性。<br>2. Provide **good help facilities and good documentation**. 提供良好的帮助功能和清晰文档。 |
+| **Expert / Frequent Users**<br>专家/高频用户 | Very familiar with both the system and tasks; well-versed in computer terminologies and syntax.<br>非常熟悉系统和任务，精通专业术语和语法。 | 1. Feedback should be **brief**. 反馈简短精炼。<br>2. Offer **abbreviated and meaningful command sequences** (e.g., `cp` in Unix). 提供简写且有意义的命令序列。<br>3. Provide **keyboard shortcuts** where possible. 尽可能提供键盘快捷键。 |
+
+### 3. Other UX Analysis Tools (其他常见分析工具)
+- Besides PACT, Personas, Scenarios, and HTA, other common tools include **Empathy Mapping**, **Customer Journey Mapping**, **Experience Mapping**, **Service Blueprinting**, and **Job-To-Be-Done (JTBD)**.
+  除了 PACT、用户画像、场景和 HTA 外，其他常用分析工具还包括：**同理心地图（Empathy Mapping）**、**客户旅程地图（Customer Journey Mapping）**、**体验地图（Experience Mapping）**、**服务蓝图（Service Blueprinting）**以及**待办任务（Job-To-Be-Done）**。
