@@ -1,0 +1,99 @@
+# Chapter 10: Usability Measurements (可用性度量)
+
+> **Exam Scope Alignment / 考试范围对应**
+> - **Section A (Objective 选择题 — 20%):** ISO 9241-11 definition, Nielsen (2001) 3 reasons for metrics, Binary metrics (1/0), NPS vs. CSAT vs. SUMI (50 items & 5 sub-scales), and User Sample Size (5 vs. 20 users).
+> - **Section B (Essay 论述题 — 40%):** **HIGH PRIORITY (`Usability evaluation`)** — Must know how to measure **Effectiveness, Efficiency, and Satisfaction** with concrete indicators and examples, plus how to choose the right number of test users.
+
+---
+
+## 📌 1. Usability Revision & Why We Need Metrics (可用性回顾与度量目的)
+
+### ISO 9241-11 Definition of Usability (ISO 9241-11 定义 — 必背)
+- **ISO 9241-11** defines usability as: *"the extent to which a product can be used by specified users to achieve specified goals with **effectiveness, efficiency and satisfaction** in a specified context of use."*
+  **ISO 9241-11** 将可用性定义为：“产品在特定使用情境下，被特定用户用于实现特定目标时的**有效性、效率和满意度**的程度。”
+- **Effectiveness (有效性):** The accuracy and completeness with which users achieve specified goals.
+  用户实现特定目标的准确度与完整度。
+- **Efficiency (效率):** The resources expended in relation to the accuracy and completeness with which users achieve goals.
+  用户为达到目标的准确度与完整度所消耗的资源（时间、精力、步骤等）。
+- **Satisfaction (满意度):** The comfort and acceptability of use.
+  使用过程中的舒适度与可接受度。
+
+### Why We Need Usability Metrics? (Nielsen, 2001) (为何需要可用性指标 — Section A & B)
+1. **Track progress between releases:** Compare improvements across different prototype versions.
+   **追踪版本间的进展：** 对比不同原型或发布版本之间的改进情况。
+2. **Assess your competitive position:** Find out whether you are better or worse than other companies, and specifically where.
+   **评估竞争地位：** 了解产品相比竞争对手是更好还是更差，以及具体差在哪里。
+3. **Make a Stop/Go decision before launching:** Determine whether the design is good enough to be released.
+   **发布前做出“停止/继续（Stop/Go）”决策：** 判断当前设计是否已足够优秀以正式上线。
+
+---
+
+## 📏 2. Common Usability Indicators / Metrics (常见可用性指标 — Section A & B 重点)
+
+- To measure abstract qualities like *"ease of use"*, we use measurable indicators such as task time, error counts, keystroke counts, opinion polls (questionnaires), and task success rates.
+  为了衡量“易用性”等抽象概念，我们使用可量化的指标，如任务时间、错误次数、按键次数、问卷调查和任务成功率等。
+
+| Metric / 指标 | Definition & How to Measure / 定义与测量方式 | Key Exam Points / 考试要点 |
+| :--- | :--- | :--- |
+| **1. Task Time**<br>任务时间 | Record how long it takes a user to complete a task in seconds and/or minutes.<br>以秒或分钟记录用户完成一项任务所需的时间。 | • Start timing when users **finish reading task scenarios**; stop when they **finish all actions**.<br>• Measures **efficiency and productivity**.<br>• 从用户**读完任务场景**开始计时，到**完成所有操作**结束；衡量**效率与生产力**。 |
+| **2. Errors**<br>错误次数 | Record any unintended action, slip, or mistake a user makes while attempting a task.<br>记录用户在执行任务过程中的任何非预期操作、失误或错误。 | • Review recordings to log each error with a description (e.g., *entering last name in first name field*) and classify them (e.g., **navigation error, selection error, interpretation error**).<br>• Provides excellent **diagnostic information** mapped directly to UI problems.<br>• 回看录像记录描述并归类（导航/选择/理解错误）；能精准定位 UI 问题。 |
+| **3. Completion Rates / Task Success**<br>完成率 / 任务成功率 | A simple measure of whether users can accomplish their goals.<br>衡量用户是否成功完成目标的直观指标。 | • Recorded as a **binary metric (`1` = Success, `0` = Failure)**.<br>• Must **predefine success criteria** before data collection to avoid poorly worded tasks.<br>• *Clear task:* "Find the current price for a share of Google stock."<br>• *Unclear task:* "Research ways to save for your retirement."<br>• **二元指标（1=成功，0=失败）**；数据收集前必须**预先定义成功标准**。 |
+| **4. Page Views / Clicks**<br>页面浏览量 / 点击量 | Fundamental tracking metrics for websites and web applications (e.g., Google Analytics).<br>网站和 Web 应用的基础追踪指标（如 Google Analytics）。 | Used to track basic user traffic and navigation behavior.<br>用于追踪基础流量与浏览行为。 |
+| **5. Conversion Rate**<br>转化率 | Measures whether users sign up or purchase a product; a special kind of completion rate.<br>衡量用户是否完成注册或购买；是一种特殊的任务完成率。 | • Essential metric in **eCommerce**; also a **binary measure (`1` = converted, `0` = not converted)**.<br>• Captured across all sales phases: landing page → registration → checkout → purchase.<br>• Lower conversion rates in shopping carts are often caused by a combination of **usability problems, errors, and time** (tested via **A/B testing**).<br>• **电商核心指标**（二元 1/0）；覆盖全销售漏斗；转化率低通常由可用性问题、错误和耗时共同导致。 |
+| **6. Test-Level Satisfaction**<br>测试级满意度 | Measures users' overall satisfaction via questionnaires.<br>通过问卷衡量用户的整体满意度。 | Common tools: **NPS (Net Promoter Score)** and **CSAT (Customer Satisfaction Score)**.<br>常用工具：**净推荐值（NPS）**与**客户满意度评分（CSAT）**。 |
+
+---
+
+## 🎯 3. Measuring the 3 Pillars of Usability (如何衡量可用性三大维度 — Section B 必背)
+
+### A. Measuring Efficiency (衡量效率)
+- **Definition:** The amount of **effort (mental/cognitive or physical)** users need to put in to achieve their goals.
+  **定义：** 用户为达成目标所付出的**精力（心理/认知或体力）**。
+- **Common Indicators (常用指标):**
+  1. Time taken on first attempt. / 首次尝试所花时间。
+  2. Time to perform a particular task. / 执行特定任务所需时间。
+  3. Number of actions or steps taken (more actions = more effort). / 完成任务的操作步数（步数越多 = 越费力）。
+- **3 Comparison Scenarios for Efficiency Measures (效率指标可用于对比的 3 种场景):**
+  1. **2+ similar products/versions** — same user group, same tasks, same environment. / **两个及以上相似产品或版本**（同用户、同任务、同环境）。
+  2. **2+ types of users** — same product, same tasks, same environment. / **两类及以上用户群体**（同产品、同任务、同环境）。
+  3. **2+ tasks** — same users, same product, same environment. / **两个及以上任务**（同用户、同产品、同环境）。
+
+### B. Measuring Effectiveness (衡量有效性)
+- **Definition:** The **accuracy and completeness** with which users achieve their goals.
+  **定义：** 用户达成目标的**准确度与完整度**。
+- **Common Indicators (常用指标):**
+  - **Accuracy (准确度):** Number of errors per unit of time. / 单位时间内的错误数量。
+  - **Completeness Rate (完整率):** Percentage of users able to successfully complete the task (`1` = complete, `0` = failed). / 成功完成任务的用户百分比。
+- **Concrete Example (PPT 经典例题):**
+  - *Goal:* Transcribe a 2-page written document into a PDF format using a new system. / *目标：* 用新系统将 2 页手写文档转录为 PDF。
+  - *Accuracy:* Measured by the **number of spelling mistakes**. / *准确度：* 用**拼写错误数量**衡量。
+  - *Completeness:* Measured by **(number of words transcribed ÷ number of words in the source document)**. / *完整度：* 用**（已转录字数 ÷ 原文档总字数）**衡量。
+
+### C. Measuring Satisfaction (衡量满意度)
+- **Two Components of Satisfaction (满意度的两大组成):**
+  1. **Comfort (舒适度):** Overall physiological or emotional responses to using the system (e.g., feeling good, warm, pleased, or uncomfortable). / 使用系统时的整体生理或情绪反应（愉悦、舒适或不适）。
+  2. **Acceptability (可接受度):** Overall attitude towards the system — whether it supports their workflow, makes them feel in command, and is helpful and easy to learn. / 对系统的整体态度——是否贴合工作方式、是否有掌控感、是否有帮助且易学。
+- **3 Key Satisfaction Measurement Tools (三大满意度测量工具 — Section A 必背):**
+  1. **NPS (Net Promoter Score / 净推荐值):** Percentage of customers who would **recommend the product to a friend** after using it (e.g., after two hours' use).
+     使用产品后（例如使用两小时后）愿意**向朋友推荐该产品**的客户比例。
+  2. **CSAT (Customer Satisfaction Score / 客户满意度评分):** Percentage of customers rating the product as **"more satisfying"** (e.g., stars, thumbs-up, or more satisfying than a previous product).
+     给产品打高分（星级、点赞或认为比旧版“更满意”）的客户比例。
+  3. **SUMI (Software Usability Measurement Inventory / 软件可用性测量量表):** An internationally standardised **50-item questionnaire** providing an overall assessment across **5 sub-scales**:
+     国际标准化的 **50 题问卷**，从 **5 个子维度**进行全面评估：
+     - **Affect (情感)**
+     - **Efficiency (效率)**
+     - **Helpfulness (有用性/帮助度)**
+     - **Control (控制感)**
+     - **Learnability (易学性)**
+
+---
+
+## 👥 4. How Many Users Do You Need? (需要多少测试用户？— Section A & B 必考)
+
+- According to **Nielsen (2001)**, the required number of users depends on whether the study is **qualitative** or **quantitative**:
+  根据 **Nielsen (2001)**，所需测试用户数量取决于评估是**定性**还是**定量**：
+
+| Study Type / 研究类型 | Recommended Users / 推荐人数 | Purpose & Reason / 目的与原因 |
+| :--- | :--- | :--- |
+| **Qualitative User Testing**<br>定性用户测试 | **2–5 users** (5 users is enough)<br>**2–5 人**（5 人已足够） | Enough to uncover the majority of usability problems and gain user insights on the system.<br>足以发现大部分可用性问题并获得关于系统的用户洞察。 |
+| **Quantitative Usability Studies**<br>定量可用性研究 | **More than 5 users** — Nielsen recommends **20 users per design**<br>**超过 5 人** — Nielsen 建议**每个设计测试 20 人** | Required when collecting numerical metrics (task time, error counts, etc.) in order to achieve a **high confidence interval** on the results.<br>在收集数值型指标（时间、错误数等）时，需要更多样本以获得**高置信区间**的统计结果。 |
