@@ -1,0 +1,171 @@
+# Chapter 8: Usability Evaluation (可用性评估)
+
+> **Exam Scope Alignment / 考试范围对应**
+> - **Section A (Objective 选择题 — 20%):** Covers all topics — Formative vs. Summative, Hawthorne Effect, Question Formats (Likert vs. Semantic Differential), Within-groups vs. Between-groups, A/B Testing, Physiological Methods (GSR/EMG/EEG).
+> - **Section B (Essay 论述题 — 40%):** **HIGH PRIORITY (`Usability evaluation`)** — Must memorize Evaluation Goals, Lab vs. Field Studies, Lab Usability Testing Guidelines (Before/During/After), Observation & Think Aloud, and Query Techniques (Interviews vs. Questionnaires).
+
+---
+
+## 🎯 1. Basics, Importance & Goals of Evaluation (评估基础、重要性与目标)
+
+- **Definition:** Evaluation is about assessing the usability of a system.
+  **定义：** 评估是对系统可用性进行评价的过程。
+- **Why we evaluate in HCI:**
+  **在 HCI 中进行评估的目的：**
+  1. Determine how usable interfaces/systems are for different user groups. / 确定界面或系统对不同用户群体的可用程度。
+  2. Identify good and bad features to inform future design. / 识别优缺点，为未来设计提供参考。
+  3. Compare design choices to assist in making decisions. / 比较不同设计方案，辅助决策。
+  4. Observe the effects of specific interfaces on users. / 观察特定界面对用户产生的影响。
+
+### Importance of Evaluation (评估的重要性)
+1. Ensure that people can use the system/product, so that they will like it. / 确保人们能用好系统/产品，从而喜欢它。
+2. Allow designers to concentrate on **real problems** rather than imaginary ones. / 让设计师专注于**真实问题**，而非凭空想象的问题。
+3. Provide a means for suggesting improvements. / 提供提出改进建议的途径。
+4. Ensure that problems are fixed **before** the system/product is shipped out. / 确保问题在产品发布**之前**得到修复。
+
+### Three Main Goals of Evaluation (评估的三大目标 — Section B 重点)
+1. **Assess extent of system functionality (评估系统功能范围):** The system must match the user's requirements and expectations of the task. / 系统必须符合用户需求以及用户对任务的预期。
+2. **Assess effect of interface on user / usability (评估界面对用户的影响/可用性):** Consider how easy the system is to learn, its usability, user satisfaction, and enjoyment/emotional response (for leisure & entertainment apps). / 考量易学性、可用性、用户满意度，以及娱乐类应用的愉悦感与情感反应。
+3. **Identify specific problems (识别具体问题):** Find design aspects that cause unexpected results or confusion amongst users in their intended context. / 找出在预期使用场景下会导致意外结果或令用户困惑的设计问题。
+
+### The 4Ws of Evaluation (评估的 4W)
+- **Why?** To validate users' requirements to see if they can use it and whether they will like it. / **为什么？** 验证用户需求，看他们是否会用、是否喜欢。
+- **What?** Early designs (Lo-fi prototype) and complete designs (Hi-fi prototype). / **评什么？** 早期低保真原型与完整高保真原型。
+- **Where?** In the field or in a laboratory. / **在哪里？** 实地环境或实验室。
+- **When?** Throughout the entire HCI iteration process. / **何时？** 贯穿整个 HCI 迭代过程。
+
+---
+
+## 📊 2. Types & Broad Methods of Evaluation (评估类型与两大方法 — Section A & B)
+
+### Formative vs. Summative Evaluation (形成性 vs. 总结性评估)
+
+| Type / 类型 | When / 时机 | Who Performs It / 执行者 |
+| :--- | :--- | :--- |
+| **Formative Evaluation**<br>形成性评估 | Done **during the design phase**.<br>在**设计阶段**进行。 | Done by the design team or by involving real users.<br>由设计团队执行，或邀请真实用户参与。 |
+| **Summative Evaluation**<br>总结性评估 | Performed with the **finished product**.<br>针对**成品**进行。 | Mostly done by **real users**.<br>主要由**真实用户**完成。 |
+
+### Expert Analysis vs. User Participation (专家分析 vs. 用户参与)
+
+| Method / 方法 | Key Characteristics / 核心特点 | Pros & Cons / 优缺点 |
+| :--- | :--- | :--- |
+| **Expert Analysis**<br>专家分析 | Intention is to identify areas likely to cause difficulties; can be used at **any stage** (design spec, storyboards, prototypes, full implementation).<br>旨在找出可能造成困难的区域；可用于**任何开发阶段**（规格书、故事板、原型、成品）。 | **Pros:** Relatively cheap (no user involvement).<br>**Cons:** Does **not** assess actual use of the system, only whether it upholds accepted usability principles.<br>**优点：** 成本较低（无需用户）。<br>**缺点：** **无法**评估真实使用情况，仅检查是否符合可用性原则。 |
+| **User Participation**<br>用户参与 | Tends to occur in the **later stages** of development when at least a **working prototype** is in place.<br>通常在开发**后期**、至少已有**可运行原型**时进行。 | Reflects actual user behaviour and real-world usability issues.<br>能反映真实用户行为和实际可用性问题。 |
+
+---
+
+## 🔬 3. Styles of Evaluation: Lab vs. Field Studies (实验室研究 vs. 实地研究 — Section B 必背)
+
+| Dimension / 维度 | Laboratory Studies (实验室研究) | Field Studies (实地研究) |
+| :--- | :--- | :--- |
+| **Definition / 定义** | Users are taken out of their normal work environment for controlled tests in a specialist usability lab.<br>将用户带离日常工作环境，在专业可用性实验室中进行受控测试。 | Observing and evaluating users in their natural working/living environment.<br>在用户的自然工作或生活环境中进行观察与评估。 |
+| **Advantages / 优点** | • Specialist equipment available (e.g., cameras, one-way mirror).<br>• Uninterrupted environment.<br>• 配备专业设备；环境不受打扰。 | • Natural environment.<br>• Context is retained.<br>• 自然真实环境；保留完整使用场景。 |
+| **Disadvantages / 缺点** | • Lack of context.<br>• Difficult to observe several users cooperating.<br>• Expensive, time-consuming, and complex.<br>• 缺乏真实场景；难以观察多人协作；昂贵、耗时且复杂。 | • Distractions.<br>• Noise.<br>• 容易受外界干扰；环境噪音多。 |
+| **When Appropriate / 适用场景** | • System location is dangerous.<br>• Very constrained single-user tasks.<br>• Comparing alternative designs in a controlled context.<br>• Deliberately manipulating context to uncover problems or observe less-used procedures.<br>• 系统环境危险；受限的单人任务；受控对比不同方案；刻意操控情境以测试冷门功能。 | • Where **context is crucial**.<br>• 当**使用场景至关重要**时。 |
+
+- **Lab Requirements (实验室测试所需条件):** A well-equipped usability lab (video cameras recording both the interface/keyboard/mouse and the user), voluntary participants (testers), and observers behind a one-way mirror.
+  设施完善的可用性实验室（摄像头分别记录界面操作与用户本人）、志愿测试者，以及单向玻璃后的观察员。
+
+### Guidelines for Conducting Usability Testing in Lab (实验室可用性测试指南 — Section B 高频考点)
+
+| Stage / 阶段 | Key Guidelines / 核心准则 |
+| :--- | :--- |
+| **Before Evaluation**<br>测试前 | 1. Establish objectives and information requirements; **pre-test everything** before the actual test.<br>   确立目标与信息需求；正式测试前**预测试所有环节**。<br>2. **Make users feel comfortable:** Emphasize evaluating the **system, not the user**; acknowledge the software may have problems; let users know they can **stop at any time**; explain monitoring equipment.<br>   **让用户放松：** 强调测试的是**系统而非用户**；承认软件可能有缺陷；告知可**随时中止**；解释监控设备用途。<br>3. **Gain cooperation:** Inform users of the study reason & observation technique; obtain **user's consent**; assure that individual results are **completely confidential**.<br>   **获得配合：** 说明研究目的与观察方式；获取**知情同意书**；保证个人结果**绝对保密**。 |
+| **During Evaluation**<br>测试中 | 1. Never ask users to perform unnecessary tasks. / 绝不让用户做无关任务。<br>2. Keep a relaxed atmosphere and be **unobtrusive** (don't let yourself or equipment get in the way). / 保持轻松氛围并**不干扰用户**。<br>3. Hand out test tasks **one at a time** (don't overwhelm). / **一次只发一个任务**（避免信息过载）。<br>4. Never indicate displeasure with the user's performance. / 绝不对用户表现流露不满。<br>5. Stop the evaluation if it becomes too unpleasant. / 若过程令用户极度不适，应立即停止。 |
+| **After Evaluation**<br>测试后 | 1. Answer any questions the user may have. / 回答用户的所有疑问。<br>2. Analyse, summarise, and report findings in relation to the initial objectives. / 结合初始目标进行分析、总结并撰写报告。 |
+
+---
+
+## 👀 4. Observation & Think Aloud (观察法与出声思考法 — Section A & B)
+
+- **Observation (观察法):** The user is observed while performing tasks. / 观察用户执行任务的过程。
+- **Think Aloud (出声思考法):** The user is asked to describe what they are doing and why, and what they think is happening. / 要求用户边操作边口头描述自己在做什么、为什么这么做以及认为系统正在发生什么。
+- **Useful for gathering (适合收集的信息):** Frequently used facilities, time needed to complete a task, confusing/frustrating interfaces, and user reactions to error messages.
+  常用功能、任务完成时间、令人困惑/沮丧的界面，以及用户对错误提示的反应。
+
+| Advantages / 优点 | Disadvantages / 缺点 |
+| :--- | :--- |
+| • Simplicity — requires little expertise.<br>• Provides useful insight.<br>• Shows how the system is actually used.<br>• 简单易行（无需高深专业知识）；提供有价值的洞察；展示系统真实使用方式。 | • Subjective and selective (user may think before describing).<br>• The act of describing may **alter task performance**.<br>• 主观且有选择性（用户会先思考再表达）；边做边说可能**改变原本的操作表现**。 |
+
+- **Hawthorne Effect / Observer Effect (霍桑效应 / 观察者效应 — Section A 必考):** People may alter their way of doing things or change their performance level simply because they know they are being observed.
+  人们可能仅仅因为知道自己正在被观察，就改变做事方式或表现水平。
+- **How to Minimise Observer Effect (如何降低观察者效应):** Minimise distractions, and make it clear that you are evaluating the **UI**, not their **personal performance**.
+  减少干扰，并明确告知评估对象是**界面**而非**个人能力**。
+- **Recording Techniques (记录方式):** Hand-written notes, Audio, Video — note that **the more complete the record, the longer it takes to analyse**.
+  手写笔记、录音、录像——注意：**记录越完整，后期分析耗时越长**。
+
+---
+
+## ❓ 5. Query Techniques: Interviews & Questionnaires (询问技术：访谈与问卷 — Section A & B)
+
+### Interviews vs. Questionnaires (访谈 vs. 问卷对比)
+
+| Technique / 技术 | Definition / 定义 | Advantages / 优点 | Disadvantages / 缺点 |
+| :--- | :--- | :--- | :--- |
+| **Interviews**<br>访谈 | Analyst questions user on a **one-to-one basis** (face-to-face or telephone).<br>分析师与用户**一对一**提问（面对面或电话）。 | • Can be varied to suit context (adapt questions to user's reaction).<br>• Issues can be explored more fully.<br>• Elicits user views & identifies unanticipated problems.<br>• 可根据语境和用户反应灵活调整问题；深入探讨问题；发掘意想不到的问题。 | • Interviewee can be very subjective and **reluctant to criticise openly**.<br>• Time-consuming.<br>• 受访者主观性强且常**不愿当面批评**；耗时较长。 |
+| **Questionnaires**<br>问卷 | A set of **fixed questions** given to users.<br>发给用户的一组**固定问题**。 | • Quick and reaches a **large user group**.<br>• Can be analyzed more systematically.<br>• 快速且能覆盖**大量用户**；便于系统化统计分析。 | • Less flexible & less probing.<br>• Requires skill to design well.<br>• **Poor return rates**.<br>• 缺乏灵活性与追问能力；设计需技巧；**回收率低**。 |
+
+### Notable HCI Questionnaires (著名 HCI 问卷 — Section A 考点)
+- **SUS (1986, Redhatch):** System Usability Scale / 系统可用性量表
+- **QUIS (1988, Maryland):** Questionnaire for UI Satisfaction / 用户界面满意度问卷
+- **PUEU (1989, IBM):** Perceived Usefulness & Ease of Use / 感知有用性与易用性问卷
+- **CSUQ (1995, IBM):** Computer System Usability Questionnaire / 计算机系统可用性问卷
+- **PUTQ (1997, Purdue):** Purdue Usability Testing Questionnaire / 普渡可用性测试问卷
+
+### Questionnaire Question Formats (问卷题型对比 — Section A & B)
+1. **Closed Questions (封闭式问题):** E.g., Multiple-choice, Checklists.
+   - *Advantage:* Easy to answer because choices are given. / *优点：* 选项已给出，易于作答。
+   - *Disadvantage:* Could **distort findings** by suggesting things that might not otherwise occur to respondents. / *缺点：* 可能暗示选项，导致**扭曲调查结果**。
+2. **Open Questions (开放式问题):** Respondents answer in any way they like.
+   - *Advantage:* Obtains a rich source of data. / *优点：* 获取丰富的数据来源。
+   - *Disadvantage:* **Difficult to analyze**. / *缺点：* **难以分析**。
+3. **Scalar Questions (量表题):**
+   - **Likert Scales (李克特量表):** A range of values describing how much a person agrees or disagrees with a statement (e.g., *Strongly disagree* to *Strongly agree*). Hard to quantify anything other than agreement/disagreement.
+     用一系列分值衡量同意或不同意程度（如“非常不同意”到“非常同意”）；除同意度外难以量化其他维度。
+   - **Semantic Differential Scales (语义差异量表):** Measures **connotative meaning** (the suggestive significance of a word) using opposite pairs (e.g., *good vs. bad, sad vs. happy, quick vs. slow*).
+     用反义词对衡量词语的**隐含/联想意义**（如好 vs. 坏、快 vs. 慢）。
+
+### Questionnaire Design Issues, Recommendations & Steps (问卷设计问题、建议与步骤)
+- **Design Issues to Check (需检查的设计问题):** Easily understood? Too vague or too precise? **Biased** (e.g., *"You support Arsenal, don't you?"*)? Necessary? Willing to answer? Applicable to all respondents?
+  是否易懂？是否过于模糊或琐碎？是否**带有引导性偏见**？是否必要？用户是否愿意提供？是否适用于所有受访者？
+- **Recommendations (设计建议):**
+  1. Prefer **closed questions** over open questions whenever possible. / 尽量优先使用**封闭式问题**。
+  2. Structure carefully: begin with **general/easy** questions, put **detailed/difficult** questions last. / 合理编排：先放**宽泛简单题**，后放**具体难题**。
+  3. Keep it short (**2 sides of A4** is quite enough) — long questionnaires deter participation. / 控制长度（**A4 纸正反两面**足矣），过长会劝退受访者。
+- **5 Steps in Conducting a Survey (问卷调查五步骤):**
+  1. Decide on target population and sample size / 确定目标人群与样本量
+  2. Develop the questions / 设计问题
+  3. **Pre-test** the questionnaire / **预测试**问卷
+  4. Conduct the survey / 正式发放调查
+  5. Collect and analyze data / 收集并分析数据
+
+---
+
+## 🧪 6. Experimental & Physiological Methods + Data Analysis (实验法、生理法与数据分析)
+
+### Controlled Experiments (受控实验 — Section A & B)
+- Evaluator chooses a **hypothesis** to test; experimental conditions differ only in the value of some **controlled variable**, so changes in behavioural measures are attributed to different conditions.
+  评估者设定**假设**；不同实验条件仅在某个**受控变量**上不同，从而将行为指标的变化归因于该变量。
+
+| Experimental Design / 实验设计 | Description / 说明 | Advantages / 优点 | Disadvantages / 缺点 |
+| :--- | :--- | :--- | :--- |
+| **Within-Groups Design**<br>组内设计 | Each subject performs the experiment under **each (all) condition(s)**.<br>每位受试者在**所有条件**下都进行测试。 | Less costly; less likely to suffer from **user variation**.<br>成本更低；受**用户个体差异**影响小。 | **Transfer of learning** is possible.<br>可能产生**学习迁移效应**（越做越熟）。 |
+| **Between-Groups Design**<br>组间设计 | Each subject performs under **only one condition**.<br>每位受试者只参与**一种条件**的测试。 | **No transfer of learning**.<br>**无学习迁移效应**。 | More users required; **user variation** can bias results.<br>需要更多用户；**个体差异**可能导致结果偏差。 |
+
+- **A/B Testing (A/B 测试):** Comparing two minor variants of a web page (e.g., show Design A to even-numbered visitors, Design B to odd-numbered visitors), monitor **dwell rate / click-through rate**, choose the better design, and repeat.
+  对比网页的两个微小变体（如偶数访客看 A，奇数访客看 B），监测**停留率/点击率**，选出更优设计并循环迭代。
+
+### Physiological Methods (生理测量法 — Section A 重点)
+- **Eye Tracking (眼动追踪):** Tracks where and how long users look on the interface. / 追踪用户在界面上的注视点与注视时长。
+- **Physiological Measurement (生理指标测量):** Emotional responses are linked to physical changes; still **difficult to interpret** (more research needed):
+  情感反应与生理变化相关，但目前仍**难以准确解读**（需进一步研究）：
+  - **Heart activity:** Blood pressure, volume, and pulse. / **心脏活动：** 血压、血容量与脉搏。
+  - **GSR (Galvanic Skin Response):** Activity of sweat glands. / **皮肤电反应（GSR）：** 汗腺活动。
+  - **EMG (Electromyogram):** Electrical activity in muscles. / **肌电图（EMG）：** 肌肉电活动。
+  - **EEG (Electroencephalogram):** Electrical activity in the brain. / **脑电图（EEG）：** 大脑电活动。
+
+### Data Analysis (数据分析)
+- **Quantitative Data Analysis (定量数据分析):** Uses statistical methods — e.g., counting, **t-tests**, **analysis of variance (ANOVA)**, time-series analysis.
+  使用统计学方法——如计数、**t 检验**、**方差分析（ANOVA）**、时间序列分析。
+- **Qualitative Data Analysis (定性数据分析):** Uses **interpretations** and **comparative analysis**.
+  使用**解释性分析**和**比较分析**。
