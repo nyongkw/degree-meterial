@@ -1,0 +1,137 @@
+# Chapter 5: UI Design Guidelines & Principles
+
+> **Exam Scope Alignment / 考试范围对应**
+> - **Section A (Objective 选择题 — 20%):** Covers all topics, especially Norman's 7-Stage Model, Gulfs of Execution/Evaluation, Slip vs. Mistake, and Color Meanings.
+> - **Section B (Essay 论述题 — 40%):** **HIGH PRIORITY** — Must memorize **Shneiderman's Eight Golden Rules** and **Norman's 6 Design Principles** with definitions and examples.
+> - **Section C (Essay 界面设计 — 40%):** **HIGH PRIORITY** — Apply **Design Principles**, **Attention-Drawing Techniques**, and **Error Message Guidelines** when designing or justifying a UI.
+
+---
+
+## 🔄 1. Interaction Model: Donald Norman's Model (唐·诺曼交互模型 — Section A 重点)
+
+### Purpose of Interaction Models (交互模型的作用)
+- Interaction models help us understand the communication between the user and the system.
+  交互模型帮助我们理解用户与系统之间的沟通机制。
+- Before proposing a design solution, we must articulate the problem and identify the problem space (e.g., current interface issues, user difficulties, desired functionality, and user requirements).
+  在提出设计方案之前，我们必须先明确问题并识别问题空间（例如当前界面的缺陷、用户遇到的困难、想要的功能以及用户需求）。
+
+### Two Phases & Seven Stages (两大阶段与七个步骤)
+- The interactive cycle is divided into two major phases: **Execution** and **Evaluation**.
+  交互循环分为两大主要阶段：**执行（Execution）**和**评估（Evaluation）**。
+- **Execution Phase (执行阶段):**
+  1. User establishes the **goal**.
+     用户确立**目标（Goal）**。
+  2. User formulates an **intention**.
+     用户形成**意图（Intention）**。
+  3. User specifies **actions** at the interface.
+     用户在界面上明确具体的**动作序列（Actions）**。
+  4. User **executes** the action.
+     用户**执行**该动作。
+- **Evaluation Phase (评估阶段):**
+  5. User **perceives** the system state.
+     用户**感知**系统当前的状态。
+  6. User **interprets** the system state.
+     用户**解释/理解**系统的状态。
+  7. User **evaluates** the system state with respect to the original goal.
+     用户根据最初的目标来**评估**系统状态是否达成预期。
+
+### Key Terms (核心关键词)
+- **Goal:** What you want to achieve (e.g., invite a friend to lunch); goals do not specify particular actions.
+  **目标（Goal）：** 你想要达成的结果（如约朋友吃午饭）；目标并不指定具体操作。
+- **Intention:** The chosen method to achieve the goal (e.g., texting, voice call, or email); goals and intentions do not have a one-to-one relationship (e.g., "Delete text" can use the Edit menu or the Delete key).
+  **意图（Intention）：** 实现目标的具体方式（如发短信、打电话或发邮件）；目标与意图不是一对一关系（如“删除文本”可通过编辑菜单或按 Delete 键）。
+- **Actions:** The sequence of physical steps for each intention (e.g., pick up phone → unlock → type → send).
+  **动作（Actions）：** 每个意图对应的一系列物理操作步骤（如拿起手机 → 解锁 → 打字 → 发送）。
+
+### The Two Gulfs (两大鸿沟 — 高频考点)
+- **Gulf of Execution (执行鸿沟):** Occurs when the user's formulation of actions does not match the actions allowed by the system.
+  当用户设想的操作方式与系统实际允许的操作不一致时，就会产生执行鸿沟。
+- **Gulf of Evaluation (评估鸿沟):** The distance between the physical presentation of the system state and the user's expectation.
+  系统状态的实际呈现形式与用户心理预期之间的差距。
+- In HCI, our primary aim is to **reduce (bridge) the gap** in both gulfs.
+  在人机交互（HCI）中，我们的核心目标是**缩小（弥合）**这两大鸿沟。
+
+---
+
+## 🏆 2. Shneiderman's Eight Golden Rules (施耐德曼八大黄金法则 — Section B & C 必背)
+
+- UI design guidelines and principles are used to **guide the design** of UIs and to **evaluate** existing UIs.
+  UI 设计指南和原则有两个核心用途：**指导界面设计**以及**评估现有界面**。
+
+| # | Golden Rule / 黄金法则 | Explanation & Design Implication / 解释与设计启示 |
+| :--- | :--- | :--- |
+| **1** | **Strive for consistency**<br>力求一致性 | Require consistent sequences of actions in similar situations, and use identical terminology in prompts, menus, and help screens.<br>在相似情境下保持一致的操作顺序，并在提示、菜单和帮助界面中使用完全相同的术语。 |
+| **2** | **Enable frequent users to use shortcuts**<br>允许高频用户使用快捷键 | As usage frequency increases, expert users want to reduce interactions and speed up tasks using abbreviations, function keys, hidden commands, and macros.<br>随着使用频率增加，熟练用户希望通过缩写、功能键、隐藏命令和宏（如 macOS Shortcuts）减少交互步数、提高效率。 |
+| **3** | **Offer informative feedback**<br>提供有信息量的反馈 | Every user action should receive immediate system feedback: modest for frequent/minor actions (clicks, scrolling, icon changes) and substantial for infrequent/major actions (page/state changes, alerts).<br>用户的每个操作都应得到即时反馈：高频/微小操作用轻量反馈（点击、滚动、图标变化），低频/重大操作用显著反馈（页面跳转、状态改变、弹窗警告）。 |
+| **4** | **Design dialog to yield closure**<br>设计具有闭合感的对话流程 | Organize sequences of actions into groups with a beginning, middle, and end; completion feedback (e.g., a "Thank you" message after checkout) gives users satisfaction, relief, and a clear signal to move on.<br>将操作序列组织为有开始、中间和结束的闭环；完成时的反馈（如结账后的“感谢购买”页面）能给用户带来成就感、安心感，并提示可以进入下一步。 |
+| **5** | **Offer simple error handling**<br>提供简单的错误处理机制 | If an error occurs, the system should detect it and offer simple, comprehensible mechanisms to fix it.<br>一旦发生错误，系统应能检测到错误并提供简单、易懂的解决方式。 |
+| **6** | **Permit easy reversal of actions**<br>允许轻松撤销操作 | Easy undo relieves anxiety because users know mistakes can be undone, encouraging them to explore unfamiliar options.<br>轻松撤销功能能缓解用户的焦虑（知道出错可复原），从而鼓励他们探索陌生功能。 |
+| **7** | **Support internal locus of control**<br>支持内部控制感 | Experienced users want to feel in charge of the system; design the system so users are the **initiators** of actions rather than passive **responders**.<br>熟练用户渴望掌控系统；应将系统设计为用户**主动发起**操作，而不是被动**应付**系统（如避免强制弹窗升级）。 |
+| **8** | **Reduce short-term memory load**<br>减轻短期记忆负担 | Because human short-term memory is limited, keep displays simple and consolidate multi-page displays (e.g., use **chunking** and **recognition rather than recall**).<br>由于人类短期记忆有限，界面应保持简洁并整合多页信息（例如使用**组块化**和**以识别代替回忆**）。 |
+
+---
+
+## 🛠️ 3. Norman's Design Principles (诺曼六大设计原则 — Section B & C 必背)
+
+| # | Principle / 原则 | Definition & UI Application / 定义与界面应用 |
+| :--- | :--- | :--- |
+| **1** | **Visibility**<br>可见性 | Refers to visible functions and clear controls/information; the more visible a function is, the easier users know what to do next ("out of sight" = hard to find and use).<br>指功能的可见度以及清晰的控件/信息；功能越可见，用户越知道下一步该做什么（“看不见”就很难找到和使用）。 |
+| **2** | **Feedback**<br>反馈 | Sending back information about what action has been done and what has been accomplished, using sound, highlighting, animation, or combinations of these.<br>向用户回传关于“刚刚执行了什么操作”以及“达成了什么结果”的信息，方式包括声音、高亮、动画或其组合。 |
+| **3** | **Constraints**<br>约束 | Restricting the kinds of user interactions possible at a given moment to prevent invalid data from being entered or invalid actions from being performed.<br>在特定时刻限制用户的交互方式，以防止输入无效数据或执行错误操作（例如灰显不可用选项、限制日期选择范围）。 |
+| **4** | **Mapping**<br>映射 | The relationship between controls and their effects in the world (e.g., arranging stove knobs to match the spatial layout of the burners).<br>控件与其在现实世界中所产生效果之间的对应关系（例如炉灶旋钮的排列位置与炉头位置一一对应）。 |
+| **5** | **Consistency**<br>一致性 | Designing interfaces to have similar operations and use similar elements for achieving similar tasks, which enhances **learnability**.<br>让界面在完成相似任务时采用相似的操作方式和界面元素，从而显著提升**易学性（Learnability）**。 |
+| **6** | **Affordance**<br>示能性/可供性 | An attribute of an object that allows people to know how to use it intuitively; for virtual UI objects, this is called **visual affordance** (e.g., a button looking pressable).<br>物体本身能让用户直觉知道该如何使用它的属性；对于虚拟界面元素则称为**视觉示能性**（如按钮看起来像可以按下去）。 |
+
+- **Other Industry UI Guidelines (其他主流界面设计规范):** Google Material Design, Apple iOS Human Interface Guidelines, and Microsoft Design Guidelines.
+  其他常见的行业界面设计规范包括：Google Material Design、Apple iOS 人机界面指南和 Microsoft 设计指南。
+
+---
+
+## ✨ 4. Techniques to Draw User's Attention (吸引用户注意力的技巧 — Section C 考点)
+
+1. **Blinking / Flashing (闪烁):**
+   - Draws attention immediately and should be used for **urgent messages only**.
+     能立刻吸引注意，应**仅用于紧急消息**。
+   - Not suitable for long messages (hard to read) and becomes very annoying if used frequently.
+     不适合长文本（难以阅读），且频繁使用会令人非常烦躁。
+2. **Bold (加粗):**
+   - An effective way to make text stand out (e.g., screen/report titles and captions).
+     让文字脱颖而出的有效方式（例如屏幕/报告标题和说明文字）。
+3. **Underlining (下划线):**
+   - A simple way to make a text object stand out, but should be used **sparingly** because it **reduces legibility**.
+     突出文本的简单方式，但应**谨慎少量使用**，因为它会**降低可读性**。
+4. **Sound (声音):**
+   - Usually used for error messages (e.g., "beep"); since it can be annoying, users must have a **turn-off option**.
+     通常用于错误提示（如“哔”声）；由于可能造成烦扰，必须为用户提供**关闭选项**。
+5. **Colour (颜色):**
+   - Use a color that stands out from the rest of the system; most effective for: **highlighting differences**, **grouping information**, **coding simple messages** (e.g., errors), **drawing attention**, and **indicating status**.
+     使用与界面其他部分形成反差的颜色；最适合用于：**突出差异、信息分组、编码简单消息（如报错）、吸引注意和指示状态**。
+   - Color usage must conform to **human expectations**:
+     颜色的使用必须符合**人类的心理预期**：
+     - **Red (红):** Stop, fire, hot, danger. / 停止、火、热、危险。
+     - **Yellow (黄):** Caution, slow, desert. / 警告、减速、沙漠。
+     - **Green (绿):** Go, OK, clear, vegetation, safe. / 通行、正常、清晰、植物、安全。
+     - **Blue (蓝):** Cold, water, calm, sky, neutral. / 寒冷、水、平静、天空、中性。
+
+---
+
+## ⚠️ 5. User Errors & Error Messages Design (用户错误与错误提示设计 — Section A & C 考点)
+
+### Slip vs. Mistake (失误 vs 认知错误)
+
+| Error Type / 错误类型 | Definition / 定义 | Examples / 例子 | Solution / 解决方法 |
+| :--- | :--- | :--- | :--- |
+| **Slip (失误/手滑)** | User understands the system and goal, has the **correct formulation of action**, BUT executes an **incorrect action** (happens at the *execution* stage).<br>用户理解系统和目标，行动计划正确，但在**执行动作时出错**（发生在执行阶段）。 | Clicking "Quit" instead of the adjacent command; closing a window when intending to resize it.<br>想点旁边的命令却误点了“退出”；想调整窗口大小却误点了“关闭”。 | **Better interface design:**<br>1. Provide adequate separation between selectable elements.<br>2. Minimize typing by using menus.<br>3. Provide clear feedback on the system's current state.<br>**改进界面设计：** 1. 增加选项间距；2. 用菜单减少打字；3. 清晰反馈系统当前状态。 |
+| **Mistake (错误/认知偏差)** | An incorrect action taken based on an **incorrect decision** — the user does not even have the right intention (happens at the *goal/intention* stage).<br>基于**错误决策**而采取的错误行动——用户连意图本身都是错的（发生在目标/意图阶段）。 | Using MS Word to design a professional name card.<br>用 MS Word 去设计专业名片。 | **Better understanding of the system** (e.g., better onboarding, clearer mental model/documentation).<br>**帮助用户更好地理解系统**（如更清晰的功能说明、引导或文档）。 |
+
+### Error Messages Design (错误提示设计准则 — Nielsen, 2001)
+1. **EXPLICIT (明确):** Clearly indicate that something has gone wrong.
+   明确指出系统发生了错误。
+2. **HUMAN-READABLE (人类可读):** Expressed clearly in plain language familiar to the user, rather than system-specific jargon or error codes.
+   使用用户熟悉的通俗语言清晰表达，避免使用生涩的系统专业术语或错误代码。
+3. **POLITE (礼貌):** Phrased politely without blaming users or implying they are stupid or doing something wrong.
+   措辞礼貌，不要指责用户，也不要暗示用户愚蠢或做错了事。
+4. **PRECISE (精准):** Describe the exact problem rather than vague generalities.
+   准确描述具体问题，而不是含糊其辞的笼统提示。
+5. **CONSTRUCTIVE (具建设性):** Provide clear advice on how to fix the problem.
+   提供具体建议，告诉用户如何解决该问题。
