@@ -1,0 +1,102 @@
+# Chapter 9: Usability Evaluation — Expert Analysis (专家分析评估)
+
+> **Exam Scope Alignment / 考试范围对应**
+> - **Section A (Objective 选择题 — 20%):** Expert Analysis pros/cons, Cognitive Walkthrough (Wharton, learnability), Heuristic Evaluation (Nielsen & Molich, 1994), identifying specific heuristics from examples.
+> - **Section B (Essay 论述题 — 40%):** **HIGH PRIORITY (`Usability evaluation`)** — Must memorize **Cognitive Walkthrough (3 prerequisites + 4 questions)**, **Nielsen's 10 Heuristics**, and **3 Stages of Conducting a Heuristic Evaluation**.
+> - **Section C (Essay 界面设计 — 40%):** Apply Nielsen's 10 Heuristics (e.g., feedback, error prevention, user control, consistency) to justify UI design choices.
+
+---
+
+## 🔍 1. Overview of Expert Analysis (专家分析概述)
+
+- **Why Expert Reviews are Fast and Inexpensive:** They do not require the use of a well-equipped usability lab, and they do not require the involvement of real users.
+  **专家评估快速且低成本的原因：** 不需要设备齐全的可用性实验室，也不需要真实用户的参与。
+- **Basic Intention:** To identify any areas of the interface that are likely to cause difficulties for users.
+  **基本目的：** 识别界面中任何可能给用户造成困难的区域。
+- **When It Can Be Used:** At **any stage** in the development process — from a design specification, through storyboards and prototypes, to full implementations.
+  **适用阶段：** 可用于开发过程的**任何阶段**——从设计规格书、故事板、原型到最终成品。
+- **Key Limitation (核心局限):** Expert analysis does **NOT** assess actual use of the system; it only evaluates whether or not a system upholds accepted usability principles.
+  专家分析**无法**评估系统的实际使用情况；它仅检查系统是否遵循公认的可用性原则。
+- **Two Main Techniques (两大核心技术):**
+  1. **Cognitive Walkthrough (认知走查)**
+  2. **Heuristic Evaluation (启发式评估)**
+
+---
+
+## 🧠 2. Cognitive Walkthrough (认知走查 — Section B 必背)
+
+### Basics & Focus (基础概念与核心焦点)
+- **Origin:** Developed by **Wharton** in the early 1990s; initially designed to evaluate **walk-up-and-use systems** such as ATMs and museum interactive exhibitions.
+  **起源：** 由 **Wharton** 在 20 世纪 90 年代初提出；最初用于评估**即走即用型系统**（如 ATM 取款机、博物馆互动展品）。
+- **Definition:** A usability evaluation method in which one or more evaluators work through a series of tasks and ask a set of questions from the perspective of the user.
+  **定义：** 一种可用性评估方法，由一名或多名评估者执行一系列任务，并从用户的视角提出一组问题。
+- **Main Focus:** To establish how easy a system is to learn (**Learnability**).
+  **核心焦点：** 评估系统的易学性（**Learnability**）。
+- **Evaluator's Role:** The expert is expected to think and act like a user trying to use the system for the **FIRST TIME** (by imagining user behaviour / using a persona, without testing real users).
+  **评估者角色：** 专家必须像**第一次**使用该系统的用户一样思考和操作（通过想象用户行为/角色画像来评估，不测试真实用户）。
+- **Combined with Think Aloud (结合出声思考法):**
+  - **Cognitive Walkthrough** finds the **most severe usability problems** and **desirable new features/functionalities**.
+    **认知走查**能够找出**最严重的可用性问题**以及**值得新增的功能特性**。
+  - **Think Aloud** helps find **all types of usability problems**.
+    **出声思考法**有助于发现**所有类型的可用性问题**。
+
+### Prerequisites Before Doing a Walkthrough (走查前的 3 个准备条件)
+1. **A prototype** of the system. / 系统的**原型**。
+2. **User profile:** An indication of who the users are and what kind of experience & knowledge they have. / **用户画像：** 明确用户是谁，以及他们具备哪些经验和知识。
+3. **Task description:** A clear description of the task the user is to perform on the system/prototype. / **任务描述：** 明确用户在系统或原型上需要执行的具体任务。
+
+### Four Questions Considered for Each Task (每个任务必问的 4 个问题 — Section B 核心)
+
+| # | Question & Focus / 问题与焦点 | Explanation & Example / 解释与例子 | Related HCI Concept / 关联概念 |
+| :--- | :--- | :--- | :--- |
+| **1** | **Will the user try and achieve the right outcome?** *(Goal Match)*<br>用户是否会尝试达成正确的结果？（目标匹配） | Check if the effect of the action matches the user's goal at that point (e.g., pressing "Save" matches saving a doc; knowing to "Log in" to TARC App before checking exam results depends on user knowledge/experience).<br>检查操作效果是否与用户当前目标一致（如按“保存”匹配保存文档；查成绩前先登录 App 取决于用户的知识经验）。 | Error — **Mistake**; Norman Model<br>错误（失误）；诺曼模型 |
+| **2** | **Will users see that the action is available?** *(Visibility)*<br>用户能看到该操作是可用的吗？（可见性） | Check whether the control is visible at the exact time users need it (e.g., a remote control with a covered panel or a menu item hidden deep in a submenu).<br>检查控件在用户需要时是否清晰可见（如带盖板的遥控器按键，或隐藏在深层子菜单里的功能）。 | Design Principle — **Visibility**; Norman Model<br>设计原则（可见性）；诺曼模型 |
+| **3** | **Once users have found the correct action, will they know it is the one they need?** *(Identify Action)*<br>找到正确操作后，用户知道这就是他们想要的吗？（识别匹配） | Check if the meaning and effect of the action are clear; problems arise from poor labels, jargon, or complex actions (e.g., `Alt+Ctrl+key`).<br>检查操作的含义和效果是否明确；糟糕的标签、行话或复杂组合键（如 `Alt+Ctrl+键`）会造成障碍。 | Norman Model<br>诺曼模型 |
+| **4** | **After the action is taken, will users understand the feedback they get?** *(Feedback)*<br>执行操作后，用户能理解系统给出的反馈吗？（反馈） | Users need appropriate feedback to know if they accomplished their goal; check if feedback is easy to miss, too brief, poorly worded, inappropriate, or ambiguous.<br>用户需要恰当反馈来确认目标是否完成；检查反馈是否容易被忽略、过于简短、措辞不当或含糊不清。 | Design Principle — **Feedback**; Norman Model<br>设计原则（反馈）；诺曼模型 |
+
+---
+
+## 📋 3. Heuristic Evaluation (启发式评估 — Section A & B 必背)
+
+### Basics (基础概念)
+- **Origin:** Proposed by **Nielsen and Molich** (developed in the 1990s; final set of 10 heuristics released in **1994**).
+  **起源：** 由 **Nielsen 和 Molich** 提出（20 世纪 90 年代发展，最终 10 条原则发布于 **1994 年**）。
+- **Definition:** Involves having a small set of evaluators **independently** examine an interface and judge its compliance with recognised usability principles (heuristics) to uncover potential usability problems.
+  **定义：** 让一小群评估者**独立**检查界面，判断其是否符合公认的可用性原则（启发式规则），从而找出潜在的可用性问题。
+- **When to Use:** Particularly useful for evaluating early designs, as well as prototypes, storyboards, and fully functioning systems.
+  **适用时机：** 特别适合评估早期设计，也可用于原型、故事板和完整系统。
+- **Alternative Principles:** Besides Nielsen & Molich's 10 heuristics, other principles such as **Ben Shneiderman's 8 Golden Rules** can also be used.
+  **其他可用原则：** 除 Nielsen 的 10 条启发式原则外，也可使用 **Ben Shneiderman 的 8 条黄金法则**。
+
+### Nielsen's Ten Heuristics (1994) (尼尔森十大启发式原则 — 必背)
+
+| # | Heuristic / 原则名称 | Definition / 定义 | Examples / 例子 |
+| :--- | :--- | :--- | :--- |
+| **1** | **Visibility of system status**<br>系统状态可见性 | Always keep users informed about what is going on through appropriate feedback within a reasonable time.<br>在合理时间内通过恰当反馈，让用户随时了解系统当前状态。 | Progress bars, confirmation messages.<br>进度条、确认提示信息。 |
+| **2** | **Match between system and the real world**<br>系统与现实世界匹配 | Speak the users' language (familiar words, phrases, concepts) rather than system-oriented terms; follow real-world conventions in natural and logical order.<br>使用用户熟悉的语言和概念而非系统术语；遵循现实世界惯例，按自然逻辑顺序呈现信息。 | Trash can icon for deleting files; calendar layout.<br>用垃圾桶图标代表删除；符合日常习惯的日历排版。 |
+| **3** | **User control and freedom**<br>用户控制与自由度 | Provide a clearly marked **"emergency exit"** so users can leave unwanted states chosen by mistake without extended dialogue; support **undo and redo**.<br>提供清晰的**“紧急出口”**以便用户误操作后快速退出，无需冗长对话；支持**撤销和重做**。 | "Go back", "Undo", "Remove from Cart", "Close Window" buttons.<br>“返回”、“撤销”、“移出购物车”、“关闭窗口”按钮。 |
+| **4** | **Consistency and standards**<br>一致性与标准 | Users should not have to wonder whether different words, situations, or actions mean the same thing; follow platform conventions.<br>不要让用户猜测不同词汇、情境或操作是否含义相同；遵循平台惯例。 | Consistent UI across MS Word, Excel & PowerPoint; using consistent button names (`Search` vs. `Find`) and colours.<br>微软 Office 套件风格一致；按钮命名与配色保持统一。 |
+| **5** | **Error prevention**<br>防错机制 | Careful design that prevents a problem from occurring in the first place — eliminate error-prone conditions or present a **confirmation option** before users commit.<br>通过周密设计从源头避免错误——消除易错条件，或在提交操作前弹出**确认提示**。 | Displaying which fields are mandatory (`*`), real-time form validation.<br>标明必填项（`*`）、表单实时校验。 |
+| **6** | **Recognition rather than recall**<br>识别而非回忆 | Minimize the user's memory load by making objects, actions, and options **visible**; instructions should be visible or easily retrievable.<br>让对象、操作和选项**保持可见**以减轻记忆负担；使用说明应可见或易于调取。 | Drop-down menus, recently opened files list, visible icons.<br>下拉菜单、最近打开文件列表、可见功能图标。 |
+| **7** | **Flexibility and efficiency of use**<br>灵活性与使用效率 | The system should cater to both **inexperienced and experienced** users; allow users to tailor frequent actions.<br>同时兼顾**新手与专家**用户；允许用户自定义高频操作。 | Keyboard shortcut keys (e.g., `Ctrl+C`, `Ctrl+S`).<br>键盘快捷键（如 `Ctrl+C`、`Ctrl+S`）。 |
+| **8** | **Aesthetic and minimalist design**<br>美观与极简设计 | Dialogues should not contain information which is **irrelevant or rarely needed**.<br>界面与对话框不应包含**无关或极少需要**的冗余信息。 | Clean Google homepage without clutter.<br>简洁无杂乱信息的 Google 首页。 |
+| **9** | **Help users recognize, diagnose, and recover from errors**<br>帮助用户识别、诊断并从错误中恢复 | Error messages should be expressed in **plain language (no codes)**, precisely indicate the problem, and constructively suggest a solution.<br>错误提示应使用**通俗语言（不用晦涩错误码）**，准确指出问题并给出建设性解决方案。 | *"Password must be at least 8 characters"* instead of *"Error 4021"*.<br>提示“密码至少需 8 位”而非“错误代码 4021”。 |
+| **10** | **Help and documentation**<br>帮助与文档 | Even though it is better if the system can be used without documentation, help should be **easy to search**, focused on the user's task, list **concrete steps**, and not be too large.<br>虽最好无需文档即可使用，但提供的帮助文档应**易于搜索**、聚焦用户任务、列出**具体步骤**且篇幅适中。 | Searchable FAQ, step-by-step tooltips/guides.<br>可搜索的常见问题库、分步操作指引。 |
+
+### Three Stages of Conducting a Heuristic Evaluation (启发式评估的三大阶段 — Section B 重点)
+1. **Briefing (简介阶段):** Introduce the system/prototype to the experts and tell them what to do.
+   向专家介绍系统或原型，并说明评估任务与要求。
+2. **Evaluation (独立评估阶段):** Each expert evaluates the system/prototype **independently** and records potential usability problems.
+   每位专家**独立**评估系统或原型，并记录发现的潜在可用性问题。
+3. **Debriefing (汇总讨论阶段):** Experts come together to discuss their findings, **prioritize** the problems found, and **suggest solutions**.
+   专家们聚在一起讨论各自的发现，对问题进行**优先级排序**，并提出**改进方案**。
+
+---
+
+## ⚖️ 4. Quick Summary: Cognitive Walkthrough vs. Heuristic Evaluation (快速对比)
+
+| Aspect / 维度 | Cognitive Walkthrough (认知走查) | Heuristic Evaluation (启发式评估) |
+| :--- | :--- | :--- |
+| **Proposer / 提出者** | Wharton (early 1990s) | Nielsen & Molich (1994) |
+| **Core Focus / 核心焦点** | **Learnability** for first-time users (task-based).<br>首次使用者的**易学性**（基于任务步骤）。 | Overall compliance with **usability principles** (10 heuristics).<br>整体是否符合**可用性原则**（十大启发式原则）。 |
+| **How It Works / 执行方式** | Walk through specific tasks asking **4 key questions** (Goal, Visibility, Identify, Feedback).<br>按步骤走查特定任务并回答 **4 个核心问题**。 | Evaluators inspect interface **independently** against heuristics, then debrief & prioritize.<br>专家先**独立**对照原则检查，再集体汇总排序。 |
