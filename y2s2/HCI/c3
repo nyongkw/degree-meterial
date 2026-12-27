@@ -1,0 +1,139 @@
+# Chapter 3: Users — Physical Capabilities
+
+> **Exam Scope Alignment / 考试范围对应**
+> - **Section A (Objective 选择题 — 20%):** Covers **All Chapters**. Focus on memorizing key numbers, sensory mechanisms, laws (Fitts's Law, Nielsen's response times), and UI design implications.
+> - **Section B & C (Essay):** Not a primary essay topic; focus on quick recall for MCQs.
+
+---
+
+## 📌 1. Overview: Human Input/Output Channels (人类输入/输出通道)
+
+- To design something for someone, we need to understand the **capabilities and limitations** of that person.
+  要为某人设计产品，我们必须了解他的**能力与局限性**。
+- Humans are limited in their capacity to process information, which has important implications for UI design.
+  人类处理信息的能力是有限的，这对用户界面设计有着重要影响。
+- Information is received and responses are given via **4 input/output channels**: **Visual**, **Auditory**, **Haptic**, and **Movement**.
+  人类通过 **4 个输入/输出通道**接收信息并作出反应：**视觉、听觉、触觉和动作**。
+
+---
+
+## 👁️ 2. Vision (视觉)
+
+### How Vision Works (视觉机制)
+- Vision is the mechanism for receiving light and transforming it into electrical energy.
+  视觉是接收光线并将其转化为电能的生理机制。
+- Light reflects from objects, and images are focused **upside-down** on the retina.
+  光线从物体表面反射，图像会**倒立**聚焦在视网膜上。
+
+### Cones vs. Rods & Peripheral Vision (视锥细胞、视杆细胞与周边视觉)
+- **Cones** are concentrated at the **front (center)** of the retina, meaning color detection is good when images are placed directly in front of the eye.
+  **视锥细胞（Cones）**集中在视网膜**正前方（中心）**，这意味着物体位于眼睛正前方时，色彩识别能力最强。
+- **Rods** are concentrated at the **sides**, meaning the eye is **not sensitive to color** at the periphery.
+  **视杆细胞（Rods）**集中在视网膜**两侧**，这意味着眼睛在周边区域**对颜色不敏感**。
+- **Peripheral vision** is **motion sensitive**, but **detail and color insensitive**.
+  **周边视觉（Peripheral vision）**对**运动敏感**，但对**细节和颜色不敏感**。
+- **UI Design Implication:** Elements outside central vision do not require detailed color; use **motion** for urgent sidebar updates, but avoid unnecessary peripheral animation (e.g., zooming sidebars) because it is distracting.
+  **UI 设计启示：** 中心视野之外的元素不需要精细配色；侧边栏的紧急更新可用**动态效果**提醒，但应避免不必要的周边动画（如来回缩放的侧边栏），因为那会分散注意力。
+
+### Color Blindness (色盲)
+- About **8% of males** and **1% of females** are color blind (Faulkner, 1998).
+  大约 **8% 的男性**和 **1% 的女性**患有色盲（Faulkner, 1998）。
+- The most common type of color blindness is **red-green**; a very small percentage of people have no color vision at all.
+  最常见的色盲类型是**红绿色盲**；极少数人完全没有色觉。
+- Interface designers must take color blindness into account (do not rely solely on color to convey information).
+  界面设计师必须考虑色盲群体（不要仅靠颜色来传达关键信息）。
+
+### Visual Processing & Optical Illusions (视觉处理与视错觉)
+- **"Seeing is believing" is not always true** — phenomena like **motion-induced blindness** and **color illusions** show how vision can be tricked.
+  **“眼见为实”并不总是对的**——例如**运动诱发盲（Motion-induced blindness）**和**色彩错觉**都说明视觉容易被欺骗。
+- **Context** is used by the brain to resolve visual ambiguity.
+  大脑会利用**上下文/情境（Context）**来消除视觉上的歧义。
+- **Law of Size Constancy:** Familiar objects are perceived as having a constant size, showing that size perception relies on factors other than just the visual angle.
+  **大小恒常性定律：** 熟悉的物体会被感知为恒定大小，这表明大小感知不仅依赖视角，还依赖其他因素。
+- Visual cues like **overlapping** help the brain perceive size and depth.
+  诸如**遮挡/重叠（Overlapping）**等视觉线索能帮助大脑感知大小和深度。
+- **Optical illusions** sometimes occur due to visual **over-compensation**, such as the **Müller-Lyer illusion** and the **Ponzo illusion**.
+  **视错觉**有时是由于大脑视觉**过度补偿**引起的，例如**缪勒-莱尔错觉（Müller-Lyer illusion）**和**庞佐错觉（Ponzo illusion）**。
+
+### Reading (阅读)
+- Reading involves several stages: perceiving the visual pattern, decoding it using internal language representation, and interpreting it using syntax knowledge (operating on phrases or sentences).
+  阅读包含多个阶段：感知视觉模式 → 用内部语言表征进行解码 → 运用句法知识对短语或句子进行理解。
+- Words can be recognized as quickly as single characters because familiar words are recognized using their **word shape**.
+  人们识别整个单词的速度可以和识别单个字母一样快，因为熟悉的单词是通过**词形轮廓（Word shape）**来识别的。
+- **UI Design Implication:** Removing word shape clues (e.g., writing text in **ALL CAPS**) reduces shape contrast for each word, slowing down reading speed and accuracy.
+  **UI 设计启示：** 消除词形线索（例如将文本全部写成**大写字母**）会降低每个单词的轮廓对比度，从而减慢阅读速度并降低准确性。
+
+---
+
+## 👂 3. Hearing (听觉)
+
+- Humans can hear frequencies ranging from **20Hz to 15kHz**.
+  人类能听到的声音频率范围是 **20Hz 到 15kHz**。
+- The ability to detect lower and upper frequency ranges deteriorates with **age** and is also affected by **health**.
+  感知低频和高频声音的能力会随着**年龄**增长而退化，也会受到**健康状况**的影响。
+- The auditory system can filter sounds and attend to specific sounds over background noise — known as the **Cocktail Party Phenomenon** (focusing on a single conversation in a noisy room).
+  听觉系统能够过滤声音并在背景噪音中专注特定声音——这被称为**鸡尾酒会效应（Cocktail Party Phenomenon）**（在嘈杂的房间里专注于某一段对话）。
+- **Common uses of sound:** To **locate** things, provide **feedback**, and attract **attention** (e.g., ATM, telephone, washing machine, air conditioner).
+  **声音的常见用途：** 用于**定位**物体、提供**反馈**以及吸引**注意力**（例如 ATM、电话、洗衣机、空调）。
+- **When to use sound for feedback or attention:**
+  **何时应使用声音提供反馈或吸引注意力：**
+  1. The information is short and simple.
+     信息简短且简单。
+  2. For alerts and warnings when an immediate response is needed.
+     用于需要立即响应的警报和警告。
+  3. The visual system is already overburdened.
+     视觉系统已经负荷过重。
+  4. The user is moving about from place to place.
+     用户正在四处移动。
+  5. Poor illumination makes vision unreliable.
+     光线不足导致视觉不可靠。
+- **Problem with sound:** Sound can easily become a source of **annoyance and distraction**.
+  **声音的缺点：** 声音很容易成为**烦扰和分心**的来源。
+- **McGurk Effect:** Demonstrates that visual cues (like seeing lips move) can override or alter what we think we hear.
+  **麦格克效应（McGurk Effect）：** 证明视觉线索（如看到嘴唇动作）会覆盖或改变我们自以为听到的声音。
+
+---
+
+## ✋ 4. Haptic / Touch (触觉)
+
+- Touch provides important feedback about the physical environment and affects user **comfort and performance**.
+  触觉提供关于物理环境的重要反馈，并直接影响用户的**舒适度与操作表现**。
+- It may be the **key sense** for someone who is visually impaired.
+  对于视力障碍者来说，触觉可能是最核心的感官。
+- Some body areas are more sensitive than others (e.g., **fingers**), so hardware like **keyboards** should provide adequate tactile feedback.
+  身体某些部位比其他部位更敏感（例如**手指**），因此**键盘**等设备应提供充分的触觉反馈。
+
+---
+
+## 🖱️ 5. Movement & Fitts's Law (动作与菲茨定律 — 选择题高频考点)
+
+### Response Time (反应与动作时间)
+- Time taken to respond to a stimulus (Detect → Process → Respond) equals **Reaction Time + Movement Time**.
+  对刺激作出反应的总时间（检测 → 处理 → 响应）等于 **反应时间（Reaction Time）+ 动作时间（Movement Time）**。
+- **Movement time** depends on physical factors such as **age** and **fitness**.
+  **动作时间**取决于**年龄**和**体能**等生理因素。
+- **Reaction time** depends on the stimulus type: **Visual ≈ 200ms**, **Auditory ≈ 150ms** (humans react faster to sound than sight).
+  **反应时间**取决于刺激类型：**视觉约 200ms**，**听觉约 150ms**（人类对声音的反应比视觉更快）。
+
+### System Response Time Limits (系统响应时间极限 — Nielsen, 1993)
+
+| Response Time / 响应时间 | User Perception / 用户感知 |
+| :--- | :--- |
+| **0.1 sec** | Feels like the system is reacting **immediately**.<br>感觉系统在**即时**响应。 |
+| **1 sec** | User notices system delay, but still **feels in control**.<br>用户察觉到系统延迟，但仍**感觉一切尽在掌控**。 |
+| **10 sec** | **Limit** for keeping user's attention; user feels the computer is slow.<br>维持用户注意力的**极限**；用户会觉得电脑响应太慢。 |
+
+### Fitts's Law (菲茨定律)
+- **Fitts's Law** predicts the movement time ($T$) required to reach a target based on distance and target size:
+  **菲茨定律**根据距离和目标大小来预测移动到目标所需的动作时间（$T$）：
+  - **$T$:** Movement time. / 动作时间。
+  - **$a$ and $b$:** Empirically determined constants that are **device-dependent**. / 通过实验测定的常数，取决于具体设备。
+  - **$D$:** Distance of movement from start to target center. / 从起点到目标中心的移动距离。
+  - **$W$:** Width of the target, which corresponds to accuracy. / 目标的宽度（与精准度相关）。
+- **Fitts's Reciprocal Tapping Paradigm (1954):** An experiment where subjects moved a stylus back and forth between two plates as quickly as possible and tapped their centers.
+  **菲茨往复敲击范式（1954）：** 一项经典实验，要求受试者用触控笔尽可能快地在两块板子之间来回移动并敲击其中心。
+- **UI Design Implications of Fitts's Law (菲茨定律的界面设计启示):**
+  - **Wheel menus** can be faster than **list menus** because all items are at an equal, short distance ($D$) from the cursor.
+    **环形菜单（Wheel menu）**比**列表菜单（List menu）**更高效，因为所有选项距离光标的距离（$D$）都更短且相等。
+  - **Screen edges and corners** can be considered to have an **"infinite" width ($W$)** because the cursor cannot overshoot them, making them very fast and easy to hit.
+    **屏幕的边缘和角落**可视为拥有**“无限”宽度（$W$）**，因为光标不会移出边界，因此非常容易且快速就能点击到。
